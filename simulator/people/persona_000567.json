@@ -1,0 +1,2527 @@
+{
+  "datasetName": "lifeos_people_1000",
+  "version": "1.0.0",
+  "personId": "persona_000567",
+  "recordCount": 12,
+  "persona": {
+    "personaId": "persona_000567",
+    "archetype": "DisciplinedProfessional",
+    "age": 56,
+    "gender": "Male",
+    "occupation": "Analyst",
+    "traits": {
+      "discipline": 0.91,
+      "anxiety": 0.54,
+      "conscientiousness": 0.9,
+      "impulsivity": 0.24,
+      "socialNeed": 0.41
+    },
+    "behaviorModel": {
+      "deadlineSensitivity": 0.84,
+      "sleepDebtImpact": 0.46,
+      "prefersShortTasksWhenStressed": false,
+      "avoidsAmbiguousTasks": false
+    },
+    "goals": [
+      {
+        "goalId": "goal_career",
+        "title": "Advance career",
+        "importance": 0.61,
+        "horizon": "Week",
+        "progress": 0.14
+      },
+      {
+        "goalId": "goal_learning",
+        "title": "Learn a new skill",
+        "importance": 0.66,
+        "horizon": "Quarter",
+        "progress": 0.51
+      }
+    ]
+  },
+  "records": [
+    {
+      "requestId": "sim_req_000567_001",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-09-06T16:00:00",
+        "dayOfWeek": "Sunday",
+        "partOfDay": "Afternoon",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.6,
+        "stress": 0.3,
+        "focusCapacity": 0.48,
+        "sleepHoursLastNight": 6.9,
+        "sleepRecovery": 0.73,
+        "motivation": 0.55,
+        "backlogPressure": 0.41,
+        "activeContexts": [
+          "Social"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.06,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_4521669",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.1,
+          "deadlineHoursLeft": 20,
+          "score": {
+            "totalScore": 2.52,
+            "goalImpact": 0.58,
+            "urgency": 0.87,
+            "energyMatch": 0.81,
+            "completionBias": 0.57,
+            "frictionPenalty": 0.36
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_5810825",
+          "title": "Schedule career planning session",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.46,
+          "deadlineHoursLeft": 9,
+          "score": {
+            "totalScore": 2.2,
+            "goalImpact": 0.67,
+            "urgency": 1.0,
+            "energyMatch": 0.58,
+            "completionBias": 0.4,
+            "frictionPenalty": 0.8
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_1282868",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.61,
+          "deadlineHoursLeft": 302,
+          "score": {
+            "totalScore": 1.92,
+            "goalImpact": 0.7,
+            "urgency": 0.03,
+            "energyMatch": 0.84,
+            "completionBias": 0.61,
+            "frictionPenalty": 0.32
+          },
+          "reasonCodes": [
+            "MomentumHelpful"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_4521669",
+        "title": "Read technical chapter",
+        "relatedGoalId": "goal_learning",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 1,
+        "score": 2.52
+      },
+      "recentHistory": [
+        "ignored one health-related suggestion yesterday",
+        "finished a small task and regained momentum",
+        "completed a workout two days ago",
+        "followed a structured routine this morning",
+        "had low motivation after lunch"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 20,
+        "missedTasksLast7Days": 19,
+        "positiveFeedbackRate": 0.76,
+        "negativeFeedbackRate": 0.27,
+        "recommendationAcceptanceRate": 0.71
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_002",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-12-31T23:30:00",
+        "dayOfWeek": "Thursday",
+        "partOfDay": "LateNight",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.32,
+        "stress": 0.26,
+        "focusCapacity": 0.61,
+        "sleepHoursLastNight": 8.7,
+        "sleepRecovery": 1.0,
+        "motivation": 0.43,
+        "backlogPressure": 0.44,
+        "activeContexts": [
+          "Recovery",
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 4,
+        "commute": false,
+        "weatherImpact": 0.13,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Office"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_3996719",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.42,
+          "deadlineHoursLeft": 47,
+          "score": {
+            "totalScore": 2.59,
+            "goalImpact": 0.75,
+            "urgency": 0.84,
+            "energyMatch": 0.74,
+            "completionBias": 0.55,
+            "frictionPenalty": 0.22
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_9968086",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.42,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.38,
+            "goalImpact": 0.63,
+            "urgency": 1.0,
+            "energyMatch": 0.55,
+            "completionBias": 0.44,
+            "frictionPenalty": 0.39
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_8961445",
+          "title": "Schedule career planning session",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.35,
+          "deadlineHoursLeft": 119,
+          "score": {
+            "totalScore": 2.34,
+            "goalImpact": 0.72,
+            "urgency": 0.6,
+            "energyMatch": 0.67,
+            "completionBias": 0.66,
+            "frictionPenalty": 0.25
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "ContextFit",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_0559341",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.48,
+          "deadlineHoursLeft": 43,
+          "score": {
+            "totalScore": 2.22,
+            "goalImpact": 0.8,
+            "urgency": 0.93,
+            "energyMatch": 0.44,
+            "completionBias": 0.42,
+            "frictionPenalty": 0.55
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_7372676",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.32,
+          "deadlineHoursLeft": 265,
+          "score": {
+            "totalScore": 1.41,
+            "goalImpact": 0.64,
+            "urgency": 0.18,
+            "energyMatch": 0.48,
+            "completionBias": 0.43,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_4017537",
+          "title": "Schedule career planning session",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.56,
+          "deadlineHoursLeft": 302,
+          "score": {
+            "totalScore": 1.33,
+            "goalImpact": 0.49,
+            "urgency": 0.09,
+            "energyMatch": 0.49,
+            "completionBias": 0.53,
+            "frictionPenalty": 0.46
+          },
+          "reasonCodes": [
+            "RecoveryCritical"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_9968086",
+        "title": "Refine resume bullet points",
+        "relatedGoalId": "goal_career",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.38
+      },
+      "recentHistory": [
+        "worked late yesterday",
+        "had an unplanned family interruption",
+        "felt overloaded after meetings",
+        "skipped one focus block yesterday"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 25,
+        "missedTasksLast7Days": 9,
+        "positiveFeedbackRate": 0.48,
+        "negativeFeedbackRate": 0.18,
+        "recommendationAcceptanceRate": 0.76
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_003",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-04-30T09:10:00",
+        "dayOfWeek": "Thursday",
+        "partOfDay": "Morning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.34,
+        "stress": 0.61,
+        "focusCapacity": 0.41,
+        "sleepHoursLastNight": 8.4,
+        "sleepRecovery": 1.0,
+        "motivation": 0.82,
+        "backlogPressure": 0.66,
+        "activeContexts": [
+          "Admin"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 1,
+        "commute": false,
+        "weatherImpact": 0.26,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_8685616",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.48,
+          "deadlineHoursLeft": 39,
+          "score": {
+            "totalScore": 2.56,
+            "goalImpact": 0.72,
+            "urgency": 0.92,
+            "energyMatch": 0.6,
+            "completionBias": 0.62,
+            "frictionPenalty": 0.56
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_9943428",
+          "title": "Study course module",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.53,
+          "deadlineHoursLeft": 15,
+          "score": {
+            "totalScore": 2.55,
+            "goalImpact": 0.76,
+            "urgency": 0.98,
+            "energyMatch": 0.54,
+            "completionBias": 0.58,
+            "frictionPenalty": 0.31
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_1566449",
+          "title": "Review job applications",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.29,
+          "deadlineHoursLeft": 6,
+          "score": {
+            "totalScore": 2.49,
+            "goalImpact": 0.81,
+            "urgency": 0.89,
+            "energyMatch": 0.64,
+            "completionBias": 0.6,
+            "frictionPenalty": 0.31
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_2567568",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.35,
+          "deadlineHoursLeft": 49,
+          "score": {
+            "totalScore": 2.21,
+            "goalImpact": 0.7,
+            "urgency": 0.88,
+            "energyMatch": 0.41,
+            "completionBias": 0.44,
+            "frictionPenalty": 0.36
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_6615016",
+          "title": "Prepare promotion notes",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.51,
+          "deadlineHoursLeft": 13,
+          "score": {
+            "totalScore": 1.95,
+            "goalImpact": 0.66,
+            "urgency": 0.9,
+            "energyMatch": 0.36,
+            "completionBias": 0.39,
+            "frictionPenalty": 0.5
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_3894639",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.75,
+          "deadlineHoursLeft": 33,
+          "score": {
+            "totalScore": 1.78,
+            "goalImpact": 0.59,
+            "urgency": 0.93,
+            "energyMatch": 0.22,
+            "completionBias": 0.38,
+            "frictionPenalty": 0.73
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_3194564",
+          "title": "Study course module",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.59,
+          "deadlineHoursLeft": 298,
+          "score": {
+            "totalScore": 0.98,
+            "goalImpact": 0.64,
+            "urgency": 0.0,
+            "energyMatch": 0.35,
+            "completionBias": 0.49,
+            "frictionPenalty": 0.59
+          },
+          "reasonCodes": [
+            "EasyWin"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_8685616",
+        "title": "Practice interview questions",
+        "relatedGoalId": "goal_learning",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 1,
+        "score": 2.56
+      },
+      "recentHistory": [
+        "ignored one health-related suggestion yesterday",
+        "slept badly",
+        "woke up later than planned"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 22,
+        "missedTasksLast7Days": 17,
+        "positiveFeedbackRate": 0.55,
+        "negativeFeedbackRate": 0.4,
+        "recommendationAcceptanceRate": 0.55
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_004",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-12-21T20:45:00",
+        "dayOfWeek": "Monday",
+        "partOfDay": "Evening",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.75,
+        "stress": 0.2,
+        "focusCapacity": 0.5,
+        "sleepHoursLastNight": 6.2,
+        "sleepRecovery": 0.72,
+        "motivation": 0.57,
+        "backlogPressure": 0.6,
+        "activeContexts": [
+          "Finance"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 4,
+        "commute": true,
+        "weatherImpact": 0.38,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_2358727",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.01,
+          "deadlineHoursLeft": 10,
+          "score": {
+            "totalScore": 2.92,
+            "goalImpact": 0.74,
+            "urgency": 0.96,
+            "energyMatch": 1.0,
+            "completionBias": 0.52,
+            "frictionPenalty": 0.15
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_4219791",
+          "title": "Review job applications",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.33,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.46,
+            "goalImpact": 0.68,
+            "urgency": 0.93,
+            "energyMatch": 0.7,
+            "completionBias": 0.4,
+            "frictionPenalty": 0.38
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_2178521",
+          "title": "Take notes from tutorial",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.31,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.35,
+            "goalImpact": 0.66,
+            "urgency": 0.94,
+            "energyMatch": 0.94,
+            "completionBias": 0.4,
+            "frictionPenalty": 0.51
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_4852742",
+          "title": "Study course module",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.52,
+          "deadlineHoursLeft": 13,
+          "score": {
+            "totalScore": 2.17,
+            "goalImpact": 0.63,
+            "urgency": 0.94,
+            "energyMatch": 0.71,
+            "completionBias": 0.49,
+            "frictionPenalty": 0.69
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_3169772",
+          "title": "Take notes from tutorial",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.45,
+          "deadlineHoursLeft": 13,
+          "score": {
+            "totalScore": 2.15,
+            "goalImpact": 0.78,
+            "urgency": 1.0,
+            "energyMatch": 0.63,
+            "completionBias": 0.28,
+            "frictionPenalty": 0.65
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_1965495",
+          "title": "Update portfolio",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.01,
+          "deadlineHoursLeft": 122,
+          "score": {
+            "totalScore": 2.06,
+            "goalImpact": 0.57,
+            "urgency": 0.55,
+            "energyMatch": 0.91,
+            "completionBias": 0.46,
+            "frictionPenalty": 0.36
+          },
+          "reasonCodes": [
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_0717975",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.66,
+          "deadlineHoursLeft": 95,
+          "score": {
+            "totalScore": 1.86,
+            "goalImpact": 0.46,
+            "urgency": 0.72,
+            "energyMatch": 0.71,
+            "completionBias": 0.41,
+            "frictionPenalty": 0.8
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_0598015",
+          "title": "Schedule career planning session",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.59,
+          "deadlineHoursLeft": 98,
+          "score": {
+            "totalScore": 1.79,
+            "goalImpact": 0.64,
+            "urgency": 0.63,
+            "energyMatch": 0.71,
+            "completionBias": 0.29,
+            "frictionPenalty": 0.65
+          },
+          "reasonCodes": [
+            "MomentumHelpful"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_2358727",
+        "title": "Complete one exercise set",
+        "relatedGoalId": "goal_learning",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear",
+          "EasyWin"
+        ],
+        "deterministicRank": 1,
+        "score": 2.92
+      },
+      "recentHistory": [
+        "missed an evening routine twice this week",
+        "avoided a high-friction task last night",
+        "completed paperwork this morning",
+        "had an unplanned family interruption",
+        "accepted two short recommendations this week"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 22,
+        "missedTasksLast7Days": 9,
+        "positiveFeedbackRate": 0.56,
+        "negativeFeedbackRate": 0.17,
+        "recommendationAcceptanceRate": 0.63
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_005",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-09-12T05:40:00",
+        "dayOfWeek": "Saturday",
+        "partOfDay": "EarlyMorning",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.95,
+        "stress": 0.34,
+        "focusCapacity": 0.91,
+        "sleepHoursLastNight": 9.8,
+        "sleepRecovery": 1.0,
+        "motivation": 0.79,
+        "backlogPressure": 0.31,
+        "activeContexts": [
+          "Family",
+          "Social",
+          "Health"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.3,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Coworking"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_1350322",
+          "title": "Prepare promotion notes",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.46,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.95,
+            "goalImpact": 0.77,
+            "urgency": 1.0,
+            "energyMatch": 1.0,
+            "completionBias": 0.6,
+            "frictionPenalty": 0.34
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_5601845",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.34,
+          "deadlineHoursLeft": 10,
+          "score": {
+            "totalScore": 2.67,
+            "goalImpact": 0.65,
+            "urgency": 1.0,
+            "energyMatch": 1.0,
+            "completionBias": 0.44,
+            "frictionPenalty": 0.36
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_5424879",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.73,
+          "deadlineHoursLeft": 55,
+          "score": {
+            "totalScore": 2.65,
+            "goalImpact": 0.63,
+            "urgency": 1.0,
+            "energyMatch": 1.0,
+            "completionBias": 0.41,
+            "frictionPenalty": 0.64
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "FocusWindow"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_5601845",
+        "title": "Complete one exercise set",
+        "relatedGoalId": "goal_learning",
+        "reasonCodes": [
+          "DeadlineNear",
+          "ContextFit",
+          "FocusWindow"
+        ],
+        "deterministicRank": 2,
+        "score": 2.67
+      },
+      "recentHistory": [
+        "felt overloaded after meetings",
+        "completed a workout two days ago",
+        "avoided a high-friction task last night"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 35,
+        "missedTasksLast7Days": 14,
+        "positiveFeedbackRate": 0.44,
+        "negativeFeedbackRate": 0.29,
+        "recommendationAcceptanceRate": 0.56
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_006",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-04-13T00:55:00",
+        "dayOfWeek": "Monday",
+        "partOfDay": "LateNight",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.55,
+        "stress": 0.28,
+        "focusCapacity": 0.24,
+        "sleepHoursLastNight": 5.9,
+        "sleepRecovery": 0.68,
+        "motivation": 0.7,
+        "backlogPressure": 0.48,
+        "activeContexts": [
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 1,
+        "commute": true,
+        "weatherImpact": 0.09,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Transit"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_2801782",
+          "title": "Schedule career planning session",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.35,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.68,
+            "goalImpact": 0.61,
+            "urgency": 0.97,
+            "energyMatch": 0.71,
+            "completionBias": 0.8,
+            "frictionPenalty": 0.25
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_5511448",
+          "title": "Schedule career planning session",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.21,
+          "deadlineHoursLeft": 8,
+          "score": {
+            "totalScore": 2.65,
+            "goalImpact": 0.68,
+            "urgency": 1.0,
+            "energyMatch": 0.78,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_8034557",
+          "title": "Schedule career planning session",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.24,
+          "deadlineHoursLeft": 77,
+          "score": {
+            "totalScore": 2.47,
+            "goalImpact": 0.7,
+            "urgency": 0.72,
+            "energyMatch": 0.8,
+            "completionBias": 0.55,
+            "frictionPenalty": 0.2
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_4684224",
+          "title": "Update portfolio",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.45,
+          "deadlineHoursLeft": 98,
+          "score": {
+            "totalScore": 2.24,
+            "goalImpact": 0.71,
+            "urgency": 0.78,
+            "energyMatch": 0.55,
+            "completionBias": 0.4,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_6112635",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.41,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.1,
+            "goalImpact": 0.46,
+            "urgency": 1.0,
+            "energyMatch": 0.64,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.65
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_9351406",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.52,
+          "deadlineHoursLeft": 299,
+          "score": {
+            "totalScore": 1.29,
+            "goalImpact": 0.65,
+            "urgency": 0.12,
+            "energyMatch": 0.45,
+            "completionBias": 0.37,
+            "frictionPenalty": 0.64
+          },
+          "reasonCodes": [
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_0604132",
+          "title": "Review job applications",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.88,
+          "deadlineHoursLeft": 289,
+          "score": {
+            "totalScore": 1.13,
+            "goalImpact": 0.79,
+            "urgency": 0.15,
+            "energyMatch": 0.4,
+            "completionBias": 0.26,
+            "frictionPenalty": 0.77
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_5511448",
+        "title": "Schedule career planning session",
+        "relatedGoalId": "goal_career",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.65
+      },
+      "recentHistory": [
+        "woke up later than planned",
+        "ignored one health-related suggestion yesterday",
+        "had an unplanned family interruption",
+        "avoided a high-friction task last night",
+        "felt overloaded after meetings"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 16,
+        "missedTasksLast7Days": 18,
+        "positiveFeedbackRate": 0.62,
+        "negativeFeedbackRate": 0.26,
+        "recommendationAcceptanceRate": 0.78
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_007",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-10-11T20:35:00",
+        "dayOfWeek": "Sunday",
+        "partOfDay": "Evening",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.46,
+        "stress": 0.39,
+        "focusCapacity": 0.37,
+        "sleepHoursLastNight": 7.4,
+        "sleepRecovery": 0.76,
+        "motivation": 0.67,
+        "backlogPressure": 0.35,
+        "activeContexts": [
+          "Family",
+          "Social"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.3,
+        "familyInterruptionsExpected": 2,
+        "locationType": "Outside"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_1213568",
+          "title": "Review job applications",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.47,
+          "deadlineHoursLeft": 15,
+          "score": {
+            "totalScore": 2.24,
+            "goalImpact": 0.62,
+            "urgency": 1.0,
+            "energyMatch": 0.52,
+            "completionBias": 0.48,
+            "frictionPenalty": 0.49
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_2257185",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.47,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.15,
+            "goalImpact": 0.58,
+            "urgency": 0.88,
+            "energyMatch": 0.68,
+            "completionBias": 0.38,
+            "frictionPenalty": 0.42
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_6391575",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.69,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 2.04,
+            "goalImpact": 0.6,
+            "urgency": 0.91,
+            "energyMatch": 0.51,
+            "completionBias": 0.51,
+            "frictionPenalty": 0.85
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_2257185",
+        "title": "Complete one exercise set",
+        "relatedGoalId": "goal_learning",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.15
+      },
+      "recentHistory": [
+        "had an unplanned family interruption",
+        "accepted two short recommendations this week",
+        "caught up on small admin items",
+        "missed an evening routine twice this week",
+        "felt overloaded after meetings",
+        "woke up later than planned"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 23,
+        "missedTasksLast7Days": 7,
+        "positiveFeedbackRate": 0.73,
+        "negativeFeedbackRate": 0.32,
+        "recommendationAcceptanceRate": 0.62
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_008",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-01-22T21:05:00",
+        "dayOfWeek": "Thursday",
+        "partOfDay": "Evening",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.49,
+        "stress": 0.54,
+        "focusCapacity": 0.57,
+        "sleepHoursLastNight": 8.5,
+        "sleepRecovery": 1.0,
+        "motivation": 0.73,
+        "backlogPressure": 0.46,
+        "activeContexts": [
+          "Family",
+          "Finance"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 2,
+        "commute": true,
+        "weatherImpact": 0.31,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Outside"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_7831655",
+          "title": "Study course module",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.24,
+          "deadlineHoursLeft": 13,
+          "score": {
+            "totalScore": 2.53,
+            "goalImpact": 0.58,
+            "urgency": 0.86,
+            "energyMatch": 0.79,
+            "completionBias": 0.7,
+            "frictionPenalty": 0.21
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_1189808",
+          "title": "Schedule career planning session",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.79,
+          "deadlineHoursLeft": 18,
+          "score": {
+            "totalScore": 2.02,
+            "goalImpact": 0.64,
+            "urgency": 1.0,
+            "energyMatch": 0.4,
+            "completionBias": 0.42,
+            "frictionPenalty": 0.63
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_1189808",
+        "title": "Schedule career planning session",
+        "relatedGoalId": "goal_career",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.02
+      },
+      "recentHistory": [
+        "worked late yesterday",
+        "completed a workout two days ago",
+        "felt overloaded after meetings"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 17,
+        "missedTasksLast7Days": 6,
+        "positiveFeedbackRate": 0.58,
+        "negativeFeedbackRate": 0.27,
+        "recommendationAcceptanceRate": 0.45
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_009",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-10-07T11:55:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "Morning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.76,
+        "stress": 0.39,
+        "focusCapacity": 0.21,
+        "sleepHoursLastNight": 8.7,
+        "sleepRecovery": 1.0,
+        "motivation": 0.51,
+        "backlogPressure": 0.74,
+        "activeContexts": [
+          "Learning",
+          "Admin",
+          "Work"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 1,
+        "commute": false,
+        "weatherImpact": 0.14,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Office"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_4096466",
+          "title": "Update portfolio",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.46,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 3.05,
+            "goalImpact": 0.75,
+            "urgency": 1.0,
+            "energyMatch": 0.93,
+            "completionBias": 0.54,
+            "frictionPenalty": 0.31
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_4914606",
+          "title": "Schedule career planning session",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.66,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.56,
+            "goalImpact": 0.71,
+            "urgency": 1.0,
+            "energyMatch": 0.77,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.53
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_1996162",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.52,
+          "deadlineHoursLeft": 30,
+          "score": {
+            "totalScore": 2.54,
+            "goalImpact": 0.73,
+            "urgency": 0.98,
+            "energyMatch": 0.93,
+            "completionBias": 0.21,
+            "frictionPenalty": 0.43
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_3326014",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.45,
+          "deadlineHoursLeft": 9,
+          "score": {
+            "totalScore": 2.42,
+            "goalImpact": 0.62,
+            "urgency": 1.0,
+            "energyMatch": 0.87,
+            "completionBias": 0.46,
+            "frictionPenalty": 0.44
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_5079469",
+          "title": "Prepare promotion notes",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.53,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.27,
+            "goalImpact": 0.44,
+            "urgency": 1.0,
+            "energyMatch": 0.87,
+            "completionBias": 0.29,
+            "frictionPenalty": 0.58
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_8688995",
+          "title": "Prepare promotion notes",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.58,
+          "deadlineHoursLeft": 66,
+          "score": {
+            "totalScore": 2.2,
+            "goalImpact": 0.69,
+            "urgency": 0.95,
+            "energyMatch": 0.69,
+            "completionBias": 0.42,
+            "frictionPenalty": 0.73
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "BacklogPressure",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_8053034",
+          "title": "Update portfolio",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.36,
+          "deadlineHoursLeft": 264,
+          "score": {
+            "totalScore": 1.55,
+            "goalImpact": 0.51,
+            "urgency": 0.14,
+            "energyMatch": 0.82,
+            "completionBias": 0.44,
+            "frictionPenalty": 0.41
+          },
+          "reasonCodes": [
+            "BacklogPressure",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_2124556",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.83,
+          "deadlineHoursLeft": 185,
+          "score": {
+            "totalScore": 1.48,
+            "goalImpact": 0.58,
+            "urgency": 0.26,
+            "energyMatch": 0.76,
+            "completionBias": 0.23,
+            "frictionPenalty": 0.81
+          },
+          "reasonCodes": [
+            "BacklogPressure",
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_4914606",
+        "title": "Schedule career planning session",
+        "relatedGoalId": "goal_career",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 2,
+        "score": 2.56
+      },
+      "recentHistory": [
+        "postponed one complex task yesterday",
+        "felt overloaded after meetings",
+        "completed paperwork this morning",
+        "caught up on small admin items",
+        "slept badly"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 20,
+        "missedTasksLast7Days": 17,
+        "positiveFeedbackRate": 0.86,
+        "negativeFeedbackRate": 0.28,
+        "recommendationAcceptanceRate": 0.66
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_010",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-09-01T16:25:00",
+        "dayOfWeek": "Tuesday",
+        "partOfDay": "Afternoon",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.52,
+        "stress": 0.17,
+        "focusCapacity": 0.38,
+        "sleepHoursLastNight": 7.8,
+        "sleepRecovery": 0.8,
+        "motivation": 0.84,
+        "backlogPressure": 0.5,
+        "activeContexts": [
+          "Health"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 1,
+        "commute": false,
+        "weatherImpact": 0.21,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Coworking"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_7107818",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.5,
+          "deadlineHoursLeft": 43,
+          "score": {
+            "totalScore": 2.15,
+            "goalImpact": 0.65,
+            "urgency": 0.74,
+            "energyMatch": 0.62,
+            "completionBias": 0.53,
+            "frictionPenalty": 0.44
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_4081200",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.51,
+          "deadlineHoursLeft": 5,
+          "score": {
+            "totalScore": 2.14,
+            "goalImpact": 0.51,
+            "urgency": 0.84,
+            "energyMatch": 0.75,
+            "completionBias": 0.42,
+            "frictionPenalty": 0.53
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_5401388",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.59,
+          "deadlineHoursLeft": 280,
+          "score": {
+            "totalScore": 1.33,
+            "goalImpact": 0.64,
+            "urgency": 0.17,
+            "energyMatch": 0.53,
+            "completionBias": 0.29,
+            "frictionPenalty": 0.78
+          },
+          "reasonCodes": [
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_7107818",
+        "title": "Refine resume bullet points",
+        "relatedGoalId": "goal_career",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 1,
+        "score": 2.15
+      },
+      "recentHistory": [
+        "postponed one complex task yesterday",
+        "accepted two short recommendations this week",
+        "slept badly",
+        "followed a structured routine this morning",
+        "completed a workout two days ago"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 19,
+        "missedTasksLast7Days": 7,
+        "positiveFeedbackRate": 0.59,
+        "negativeFeedbackRate": 0.17,
+        "recommendationAcceptanceRate": 0.56
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_011",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-01-25T21:25:00",
+        "dayOfWeek": "Sunday",
+        "partOfDay": "Evening",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.18,
+        "stress": 0.41,
+        "focusCapacity": 0.65,
+        "sleepHoursLastNight": 5.2,
+        "sleepRecovery": 0.65,
+        "motivation": 0.4,
+        "backlogPressure": 0.52,
+        "activeContexts": [
+          "Social",
+          "Admin"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.1,
+        "familyInterruptionsExpected": 2,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_4835255",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.04,
+          "deadlineHoursLeft": 8,
+          "score": {
+            "totalScore": 2.82,
+            "goalImpact": 0.66,
+            "urgency": 0.96,
+            "energyMatch": 0.52,
+            "completionBias": 0.69,
+            "frictionPenalty": 0.0
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin"
+          ]
+        },
+        {
+          "taskId": "task_8731510",
+          "title": "Review job applications",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.0,
+          "deadlineHoursLeft": 5,
+          "score": {
+            "totalScore": 2.41,
+            "goalImpact": 0.59,
+            "urgency": 1.0,
+            "energyMatch": 0.53,
+            "completionBias": 0.64,
+            "frictionPenalty": 0.19
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin"
+          ]
+        },
+        {
+          "taskId": "task_4650509",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.75,
+          "deadlineHoursLeft": 9,
+          "score": {
+            "totalScore": 2.26,
+            "goalImpact": 0.85,
+            "urgency": 1.0,
+            "energyMatch": 0.4,
+            "completionBias": 0.38,
+            "frictionPenalty": 0.82
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_4002482",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.48,
+          "deadlineHoursLeft": 113,
+          "score": {
+            "totalScore": 1.72,
+            "goalImpact": 0.69,
+            "urgency": 0.67,
+            "energyMatch": 0.3,
+            "completionBias": 0.53,
+            "frictionPenalty": 0.4
+          },
+          "reasonCodes": [
+            "MomentumHelpful"
+          ]
+        },
+        {
+          "taskId": "task_8382328",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.48,
+          "deadlineHoursLeft": 36,
+          "score": {
+            "totalScore": 1.71,
+            "goalImpact": 0.62,
+            "urgency": 0.81,
+            "energyMatch": 0.27,
+            "completionBias": 0.34,
+            "frictionPenalty": 0.78
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_8731510",
+        "title": "Review job applications",
+        "relatedGoalId": "goal_career",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.41
+      },
+      "recentHistory": [
+        "slept badly",
+        "worked late yesterday",
+        "postponed one complex task yesterday",
+        "had an unplanned family interruption",
+        "completed a workout two days ago",
+        "woke up later than planned"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 26,
+        "missedTasksLast7Days": 14,
+        "positiveFeedbackRate": 0.83,
+        "negativeFeedbackRate": 0.21,
+        "recommendationAcceptanceRate": 0.75
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000567_012",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000567",
+        "archetype": "DisciplinedProfessional",
+        "age": 56,
+        "gender": "Male",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.91,
+          "anxiety": 0.54,
+          "conscientiousness": 0.9,
+          "impulsivity": 0.24,
+          "socialNeed": 0.41
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.84,
+          "sleepDebtImpact": 0.46,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_career",
+            "title": "Advance career",
+            "importance": 0.61,
+            "horizon": "Week",
+            "progress": 0.14
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.66,
+            "horizon": "Quarter",
+            "progress": 0.51
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-10-30T12:45:00",
+        "dayOfWeek": "Friday",
+        "partOfDay": "Midday",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.59,
+        "stress": 0.5,
+        "focusCapacity": 0.66,
+        "sleepHoursLastNight": 5.9,
+        "sleepRecovery": 0.65,
+        "motivation": 0.71,
+        "backlogPressure": 0.66,
+        "activeContexts": [
+          "Finance",
+          "Learning",
+          "Recovery"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 2,
+        "commute": true,
+        "weatherImpact": 0.44,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Transit"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_4141163",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.34,
+          "deadlineHoursLeft": 21,
+          "score": {
+            "totalScore": 2.71,
+            "goalImpact": 0.65,
+            "urgency": 0.98,
+            "energyMatch": 0.77,
+            "completionBias": 0.53,
+            "frictionPenalty": 0.3
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_7044793",
+          "title": "Prepare promotion notes",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.17,
+          "deadlineHoursLeft": 18,
+          "score": {
+            "totalScore": 2.62,
+            "goalImpact": 0.59,
+            "urgency": 0.88,
+            "energyMatch": 0.87,
+            "completionBias": 0.6,
+            "frictionPenalty": 0.12
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_4541809",
+          "title": "Refine resume bullet points",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.25,
+          "deadlineHoursLeft": 180,
+          "score": {
+            "totalScore": 2.41,
+            "goalImpact": 0.5,
+            "urgency": 0.55,
+            "energyMatch": 0.95,
+            "completionBias": 0.66,
+            "frictionPenalty": 0.18
+          },
+          "reasonCodes": [
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_4231582",
+          "title": "Take notes from tutorial",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.25,
+          "deadlineHoursLeft": 16,
+          "score": {
+            "totalScore": 2.37,
+            "goalImpact": 0.67,
+            "urgency": 0.84,
+            "energyMatch": 0.82,
+            "completionBias": 0.4,
+            "frictionPenalty": 0.42
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_7727245",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.52,
+          "deadlineHoursLeft": 23,
+          "score": {
+            "totalScore": 2.29,
+            "goalImpact": 0.59,
+            "urgency": 0.99,
+            "energyMatch": 0.71,
+            "completionBias": 0.49,
+            "frictionPenalty": 0.56
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_2763564",
+          "title": "Study course module",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.64,
+          "deadlineHoursLeft": 80,
+          "score": {
+            "totalScore": 2.15,
+            "goalImpact": 0.58,
+            "urgency": 0.68,
+            "energyMatch": 0.69,
+            "completionBias": 0.42,
+            "frictionPenalty": 0.5
+          },
+          "reasonCodes": [
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_0067771",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.6,
+          "deadlineHoursLeft": 157,
+          "score": {
+            "totalScore": 1.63,
+            "goalImpact": 0.63,
+            "urgency": 0.54,
+            "energyMatch": 0.61,
+            "completionBias": 0.28,
+            "frictionPenalty": 0.7
+          },
+          "reasonCodes": [
+            "HighFriction",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_1603509",
+          "title": "Review job applications",
+          "relatedGoalId": "goal_career",
+          "estimatedEffort": "High",
+          "ambiguity": 0.71,
+          "deadlineHoursLeft": 265,
+          "score": {
+            "totalScore": 1.56,
+            "goalImpact": 0.48,
+            "urgency": 0.36,
+            "energyMatch": 0.72,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.62
+          },
+          "reasonCodes": [
+            "FocusWindow"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_4141163",
+        "title": "Refine resume bullet points",
+        "relatedGoalId": "goal_career",
+        "reasonCodes": [
+          "DeadlineNear",
+          "ContextFit"
+        ],
+        "deterministicRank": 1,
+        "score": 2.71
+      },
+      "recentHistory": [
+        "missed an evening routine twice this week",
+        "slept badly",
+        "worked late yesterday",
+        "completed paperwork this morning",
+        "had an unplanned family interruption"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 16,
+        "missedTasksLast7Days": 14,
+        "positiveFeedbackRate": 0.42,
+        "negativeFeedbackRate": 0.17,
+        "recommendationAcceptanceRate": 0.72
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    }
+  ]
+}

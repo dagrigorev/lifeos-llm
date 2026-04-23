@@ -1,0 +1,2527 @@
+{
+  "datasetName": "lifeos_people_1000",
+  "version": "1.0.0",
+  "personId": "persona_000756",
+  "recordCount": 12,
+  "persona": {
+    "personaId": "persona_000756",
+    "archetype": "RecoveringAfterBurnout",
+    "age": 30,
+    "gender": "Female",
+    "occupation": "Analyst",
+    "traits": {
+      "discipline": 0.62,
+      "anxiety": 0.6,
+      "conscientiousness": 0.62,
+      "impulsivity": 0.26,
+      "socialNeed": 0.49
+    },
+    "behaviorModel": {
+      "deadlineSensitivity": 0.57,
+      "sleepDebtImpact": 0.71,
+      "prefersShortTasksWhenStressed": true,
+      "avoidsAmbiguousTasks": true
+    },
+    "goals": [
+      {
+        "goalId": "goal_sleep",
+        "title": "Stabilize sleep schedule",
+        "importance": 0.62,
+        "horizon": "Week",
+        "progress": 0.3
+      },
+      {
+        "goalId": "goal_health",
+        "title": "Improve overall health",
+        "importance": 1.0,
+        "horizon": "Quarter",
+        "progress": 0.74
+      },
+      {
+        "goalId": "goal_stability",
+        "title": "Reduce daily chaos",
+        "importance": 0.57,
+        "horizon": "Quarter",
+        "progress": 0.54
+      }
+    ]
+  },
+  "records": [
+    {
+      "requestId": "sim_req_000756_001",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-03-14T05:15:00",
+        "dayOfWeek": "Saturday",
+        "partOfDay": "EarlyMorning",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.39,
+        "stress": 0.33,
+        "focusCapacity": 0.65,
+        "sleepHoursLastNight": 6.1,
+        "sleepRecovery": 0.72,
+        "motivation": 0.64,
+        "backlogPressure": 0.61,
+        "activeContexts": [
+          "Learning",
+          "Recovery"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.09,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_0392029",
+          "title": "Process backlog items",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.16,
+          "deadlineHoursLeft": 48,
+          "score": {
+            "totalScore": 2.42,
+            "goalImpact": 0.61,
+            "urgency": 0.95,
+            "energyMatch": 0.66,
+            "completionBias": 0.5,
+            "frictionPenalty": 0.15
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_8948707",
+          "title": "Take evening wind-down walk",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "High",
+          "ambiguity": 0.67,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 1.88,
+            "goalImpact": 0.63,
+            "urgency": 0.84,
+            "energyMatch": 0.27,
+            "completionBias": 0.22,
+            "frictionPenalty": 0.52
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "RecoveryCritical"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_0392029",
+        "title": "Process backlog items",
+        "relatedGoalId": "goal_stability",
+        "reasonCodes": [
+          "DeadlineNear",
+          "EasyWin"
+        ],
+        "deterministicRank": 1,
+        "score": 2.42
+      },
+      "recentHistory": [
+        "felt overloaded after meetings",
+        "accepted two short recommendations this week",
+        "postponed one complex task yesterday"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 8,
+        "missedTasksLast7Days": 12,
+        "positiveFeedbackRate": 0.74,
+        "negativeFeedbackRate": 0.23,
+        "recommendationAcceptanceRate": 0.39
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_002",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-05-18T02:55:00",
+        "dayOfWeek": "Monday",
+        "partOfDay": "LateNight",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.25,
+        "stress": 0.56,
+        "focusCapacity": 0.18,
+        "sleepHoursLastNight": 5.7,
+        "sleepRecovery": 0.82,
+        "motivation": 0.92,
+        "backlogPressure": 0.52,
+        "activeContexts": [
+          "Work",
+          "Health",
+          "Recovery"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.25,
+        "familyInterruptionsExpected": 2,
+        "locationType": "Office"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_2458274",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.54,
+          "deadlineHoursLeft": 6,
+          "score": {
+            "totalScore": 2.5,
+            "goalImpact": 0.92,
+            "urgency": 1.0,
+            "energyMatch": 0.57,
+            "completionBias": 0.39,
+            "frictionPenalty": 0.47
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_5924795",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.13,
+          "deadlineHoursLeft": 315,
+          "score": {
+            "totalScore": 1.64,
+            "goalImpact": 1.0,
+            "urgency": 0.0,
+            "energyMatch": 0.34,
+            "completionBias": 0.49,
+            "frictionPenalty": 0.3
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "EasyWin",
+            "RecoveryCritical"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_2458274",
+        "title": "Drink water and log it",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear",
+          "RecoveryCritical"
+        ],
+        "deterministicRank": 1,
+        "score": 2.5
+      },
+      "recentHistory": [
+        "had an unplanned family interruption",
+        "felt overloaded after meetings",
+        "completed a workout two days ago",
+        "finished a small task and regained momentum",
+        "slept badly"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 15,
+        "missedTasksLast7Days": 12,
+        "positiveFeedbackRate": 0.92,
+        "negativeFeedbackRate": 0.29,
+        "recommendationAcceptanceRate": 0.71
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_003",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-11-18T20:25:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "Evening",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.55,
+        "stress": 0.59,
+        "focusCapacity": 0.29,
+        "sleepHoursLastNight": 6.1,
+        "sleepRecovery": 0.91,
+        "motivation": 0.85,
+        "backlogPressure": 0.42,
+        "activeContexts": [
+          "Admin",
+          "Health"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 3,
+        "commute": false,
+        "weatherImpact": 0.03,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Home"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_1743774",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.35,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.9,
+            "goalImpact": 0.96,
+            "urgency": 0.99,
+            "energyMatch": 0.94,
+            "completionBias": 0.32,
+            "frictionPenalty": 0.23
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_6198748",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.45,
+          "deadlineHoursLeft": 191,
+          "score": {
+            "totalScore": 2.49,
+            "goalImpact": 1.0,
+            "urgency": 0.48,
+            "energyMatch": 0.82,
+            "completionBias": 0.54,
+            "frictionPenalty": 0.33
+          },
+          "reasonCodes": [
+            "GoalHigh"
+          ]
+        },
+        {
+          "taskId": "task_8764321",
+          "title": "Take evening wind-down walk",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.27,
+          "deadlineHoursLeft": 43,
+          "score": {
+            "totalScore": 1.91,
+            "goalImpact": 0.51,
+            "urgency": 0.81,
+            "energyMatch": 0.57,
+            "completionBias": 0.26,
+            "frictionPenalty": 0.49
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_1743774",
+        "title": "Book medical checkup",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear",
+          "ContextFit"
+        ],
+        "deterministicRank": 1,
+        "score": 2.9
+      },
+      "recentHistory": [
+        "completed a workout two days ago",
+        "finished a small task and regained momentum",
+        "followed a structured routine this morning",
+        "had an unplanned family interruption",
+        "skipped one focus block yesterday"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 18,
+        "missedTasksLast7Days": 16,
+        "positiveFeedbackRate": 0.32,
+        "negativeFeedbackRate": 0.32,
+        "recommendationAcceptanceRate": 0.61
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_004",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-04-29T09:30:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "Morning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.31,
+        "stress": 0.45,
+        "focusCapacity": 0.53,
+        "sleepHoursLastNight": 4.3,
+        "sleepRecovery": 0.48,
+        "motivation": 0.89,
+        "backlogPressure": 0.38,
+        "activeContexts": [
+          "Learning",
+          "Health"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 5,
+        "commute": false,
+        "weatherImpact": 0.0,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Coworking"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_6584113",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.71,
+          "deadlineHoursLeft": 15,
+          "score": {
+            "totalScore": 2.31,
+            "goalImpact": 1.0,
+            "urgency": 0.88,
+            "energyMatch": 0.31,
+            "completionBias": 0.52,
+            "frictionPenalty": 0.69
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_8884708",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.18,
+          "deadlineHoursLeft": 85,
+          "score": {
+            "totalScore": 2.29,
+            "goalImpact": 1.0,
+            "urgency": 0.67,
+            "energyMatch": 0.37,
+            "completionBias": 0.37,
+            "frictionPenalty": 0.35
+          },
+          "reasonCodes": [
+            "GoalHigh"
+          ]
+        },
+        {
+          "taskId": "task_6552253",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.34,
+          "deadlineHoursLeft": 36,
+          "score": {
+            "totalScore": 2.14,
+            "goalImpact": 0.99,
+            "urgency": 0.9,
+            "energyMatch": 0.22,
+            "completionBias": 0.15,
+            "frictionPenalty": 0.46
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "LowEnergyMismatch"
+          ]
+        },
+        {
+          "taskId": "task_1283549",
+          "title": "Log sleep routine",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.29,
+          "deadlineHoursLeft": 265,
+          "score": {
+            "totalScore": 1.6,
+            "goalImpact": 0.64,
+            "urgency": 0.26,
+            "energyMatch": 0.49,
+            "completionBias": 0.5,
+            "frictionPenalty": 0.34
+          },
+          "reasonCodes": [
+            "EasyWin"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_6584113",
+        "title": "Drink water and log it",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 1,
+        "score": 2.31
+      },
+      "recentHistory": [
+        "slept badly",
+        "worked late yesterday",
+        "postponed one complex task yesterday",
+        "felt overloaded after meetings",
+        "ignored one health-related suggestion yesterday",
+        "followed a structured routine this morning"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 17,
+        "missedTasksLast7Days": 9,
+        "positiveFeedbackRate": 0.68,
+        "negativeFeedbackRate": 0.2,
+        "recommendationAcceptanceRate": 0.86
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_005",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-12-30T09:15:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "Morning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.21,
+        "stress": 0.84,
+        "focusCapacity": 0.54,
+        "sleepHoursLastNight": 6.7,
+        "sleepRecovery": 0.89,
+        "motivation": 0.54,
+        "backlogPressure": 0.44,
+        "activeContexts": [
+          "Admin",
+          "Recovery",
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 1,
+        "commute": false,
+        "weatherImpact": 0.33,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_1195074",
+          "title": "Set bedtime alarm",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.47,
+          "deadlineHoursLeft": 36,
+          "score": {
+            "totalScore": 2.38,
+            "goalImpact": 0.63,
+            "urgency": 0.9,
+            "energyMatch": 0.58,
+            "completionBias": 0.41,
+            "frictionPenalty": 0.33
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "StressSensitive",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_0904208",
+          "title": "Organize calendar",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.44,
+          "deadlineHoursLeft": 68,
+          "score": {
+            "totalScore": 2.33,
+            "goalImpact": 0.59,
+            "urgency": 0.78,
+            "energyMatch": 0.52,
+            "completionBias": 0.55,
+            "frictionPenalty": 0.3
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "StressSensitive",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_4891729",
+          "title": "Log sleep routine",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.14,
+          "deadlineHoursLeft": 12,
+          "score": {
+            "totalScore": 2.24,
+            "goalImpact": 0.79,
+            "urgency": 0.98,
+            "energyMatch": 0.47,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.29
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "StressSensitive",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_2266434",
+          "title": "Clear small admin tasks",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.42,
+          "deadlineHoursLeft": 58,
+          "score": {
+            "totalScore": 2.18,
+            "goalImpact": 0.59,
+            "urgency": 0.86,
+            "energyMatch": 0.52,
+            "completionBias": 0.53,
+            "frictionPenalty": 0.31
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "StressSensitive",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_8252333",
+          "title": "Set bedtime alarm",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "High",
+          "ambiguity": 0.61,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 1.4,
+            "goalImpact": 0.55,
+            "urgency": 0.94,
+            "energyMatch": 0.0,
+            "completionBias": 0.1,
+            "frictionPenalty": 0.62
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "StressSensitive",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_3036713",
+          "title": "Prepare room for sleep",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "High",
+          "ambiguity": 0.85,
+          "deadlineHoursLeft": 269,
+          "score": {
+            "totalScore": 1.22,
+            "goalImpact": 0.79,
+            "urgency": 0.29,
+            "energyMatch": 0.16,
+            "completionBias": 0.28,
+            "frictionPenalty": 0.76
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "LowEnergyMismatch",
+            "StressSensitive",
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_1195074",
+        "title": "Set bedtime alarm",
+        "relatedGoalId": "goal_sleep",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 1,
+        "score": 2.38
+      },
+      "recentHistory": [
+        "felt overloaded after meetings",
+        "avoided a high-friction task last night",
+        "worked late yesterday"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 23,
+        "missedTasksLast7Days": 15,
+        "positiveFeedbackRate": 0.52,
+        "negativeFeedbackRate": 0.4,
+        "recommendationAcceptanceRate": 0.56
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_006",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-06-28T23:50:00",
+        "dayOfWeek": "Sunday",
+        "partOfDay": "LateNight",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.56,
+        "stress": 0.53,
+        "focusCapacity": 0.48,
+        "sleepHoursLastNight": 7.2,
+        "sleepRecovery": 0.98,
+        "motivation": 0.67,
+        "backlogPressure": 0.45,
+        "activeContexts": [
+          "Recovery",
+          "Learning",
+          "Admin"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.46,
+        "familyInterruptionsExpected": 2,
+        "locationType": "Home"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_4302784",
+          "title": "Go for a 30-minute walk",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.5,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 2.92,
+            "goalImpact": 0.95,
+            "urgency": 0.94,
+            "energyMatch": 0.82,
+            "completionBias": 0.43,
+            "frictionPenalty": 0.39
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_9603323",
+          "title": "Prepare room for sleep",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.42,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.49,
+            "goalImpact": 0.59,
+            "urgency": 0.95,
+            "energyMatch": 0.75,
+            "completionBias": 0.48,
+            "frictionPenalty": 0.34
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_0438241",
+          "title": "Log sleep routine",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.48,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.47,
+            "goalImpact": 0.57,
+            "urgency": 1.0,
+            "energyMatch": 0.85,
+            "completionBias": 0.39,
+            "frictionPenalty": 0.35
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_2191641",
+          "title": "Log sleep routine",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.59,
+          "deadlineHoursLeft": 9,
+          "score": {
+            "totalScore": 2.35,
+            "goalImpact": 0.61,
+            "urgency": 0.97,
+            "energyMatch": 0.75,
+            "completionBias": 0.42,
+            "frictionPenalty": 0.57
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_3258316",
+          "title": "Clear small admin tasks",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.44,
+          "deadlineHoursLeft": 6,
+          "score": {
+            "totalScore": 2.29,
+            "goalImpact": 0.52,
+            "urgency": 0.9,
+            "energyMatch": 0.78,
+            "completionBias": 0.61,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_1784227",
+          "title": "Go for a 30-minute walk",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.67,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.27,
+            "goalImpact": 1.0,
+            "urgency": 0.95,
+            "energyMatch": 0.39,
+            "completionBias": 0.27,
+            "frictionPenalty": 0.47
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_3105487",
+          "title": "Plan tomorrow",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "High",
+          "ambiguity": 0.82,
+          "deadlineHoursLeft": 26,
+          "score": {
+            "totalScore": 1.9,
+            "goalImpact": 0.59,
+            "urgency": 0.83,
+            "energyMatch": 0.58,
+            "completionBias": 0.24,
+            "frictionPenalty": 0.67
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_4302784",
+        "title": "Go for a 30-minute walk",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 1,
+        "score": 2.92
+      },
+      "recentHistory": [
+        "had an unplanned family interruption",
+        "finished a small task and regained momentum",
+        "ignored one health-related suggestion yesterday",
+        "slept badly"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 18,
+        "missedTasksLast7Days": 12,
+        "positiveFeedbackRate": 0.65,
+        "negativeFeedbackRate": 0.28,
+        "recommendationAcceptanceRate": 0.62
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_007",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-01-30T12:20:00",
+        "dayOfWeek": "Friday",
+        "partOfDay": "Midday",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.46,
+        "stress": 0.5,
+        "focusCapacity": 0.72,
+        "sleepHoursLastNight": 7.0,
+        "sleepRecovery": 0.74,
+        "motivation": 0.89,
+        "backlogPressure": 0.47,
+        "activeContexts": [
+          "Health"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 4,
+        "commute": false,
+        "weatherImpact": 0.08,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Outside"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_1532984",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.15,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.7,
+            "goalImpact": 0.93,
+            "urgency": 0.95,
+            "energyMatch": 0.6,
+            "completionBias": 0.41,
+            "frictionPenalty": 0.32
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_8840717",
+          "title": "Log sleep routine",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.55,
+          "deadlineHoursLeft": 180,
+          "score": {
+            "totalScore": 1.86,
+            "goalImpact": 0.67,
+            "urgency": 0.46,
+            "energyMatch": 0.72,
+            "completionBias": 0.34,
+            "frictionPenalty": 0.53
+          },
+          "reasonCodes": [
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_7102917",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.71,
+          "deadlineHoursLeft": 200,
+          "score": {
+            "totalScore": 1.72,
+            "goalImpact": 0.98,
+            "urgency": 0.3,
+            "energyMatch": 0.41,
+            "completionBias": 0.41,
+            "frictionPenalty": 0.62
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_4488690",
+          "title": "Stop screen time by 22:30",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "High",
+          "ambiguity": 0.76,
+          "deadlineHoursLeft": 316,
+          "score": {
+            "totalScore": 1.04,
+            "goalImpact": 0.66,
+            "urgency": 0.06,
+            "energyMatch": 0.41,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.71
+          },
+          "reasonCodes": [
+            "HighFriction",
+            "FocusWindow"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_1532984",
+        "title": "Drink water and log it",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 1,
+        "score": 2.7
+      },
+      "recentHistory": [
+        "completed a workout two days ago",
+        "woke up later than planned",
+        "slept badly",
+        "finished a small task and regained momentum",
+        "avoided a high-friction task last night"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 17,
+        "missedTasksLast7Days": 17,
+        "positiveFeedbackRate": 0.5,
+        "negativeFeedbackRate": 0.36,
+        "recommendationAcceptanceRate": 0.83
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_008",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-01-20T04:00:00",
+        "dayOfWeek": "Tuesday",
+        "partOfDay": "LateNight",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.19,
+        "stress": 0.72,
+        "focusCapacity": 0.28,
+        "sleepHoursLastNight": 4.8,
+        "sleepRecovery": 0.27,
+        "motivation": 0.88,
+        "backlogPressure": 0.62,
+        "activeContexts": [
+          "Health"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 1,
+        "commute": false,
+        "weatherImpact": 0.32,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Transit"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_0863916",
+          "title": "Take evening wind-down walk",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.57,
+          "deadlineHoursLeft": 10,
+          "score": {
+            "totalScore": 1.99,
+            "goalImpact": 0.66,
+            "urgency": 1.0,
+            "energyMatch": 0.42,
+            "completionBias": 0.22,
+            "frictionPenalty": 0.63
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "SleepRecoveryNeeded",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_8993885",
+          "title": "Log sleep routine",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "High",
+          "ambiguity": 0.41,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 1.89,
+            "goalImpact": 0.7,
+            "urgency": 0.95,
+            "energyMatch": 0.29,
+            "completionBias": 0.28,
+            "frictionPenalty": 0.65
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "SleepRecoveryNeeded",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_3240103",
+          "title": "Take evening wind-down walk",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.71,
+          "deadlineHoursLeft": 54,
+          "score": {
+            "totalScore": 1.51,
+            "goalImpact": 0.64,
+            "urgency": 0.84,
+            "energyMatch": 0.31,
+            "completionBias": 0.22,
+            "frictionPenalty": 0.57
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "SleepRecoveryNeeded",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_3077469",
+          "title": "Tidy workspace",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "High",
+          "ambiguity": 0.61,
+          "deadlineHoursLeft": 49,
+          "score": {
+            "totalScore": 1.12,
+            "goalImpact": 0.45,
+            "urgency": 0.83,
+            "energyMatch": 0.01,
+            "completionBias": 0.19,
+            "frictionPenalty": 0.64
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "SleepRecoveryNeeded",
+            "RecoveryCritical"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_8993885",
+        "title": "Log sleep routine",
+        "relatedGoalId": "goal_sleep",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 1.89
+      },
+      "recentHistory": [
+        "slept badly",
+        "worked late yesterday",
+        "postponed one complex task yesterday",
+        "woke up later than planned",
+        "had an unplanned family interruption",
+        "completed a workout two days ago",
+        "had low motivation after lunch"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 17,
+        "missedTasksLast7Days": 20,
+        "positiveFeedbackRate": 0.56,
+        "negativeFeedbackRate": 0.44,
+        "recommendationAcceptanceRate": 0.65
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_009",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-08-09T08:05:00",
+        "dayOfWeek": "Sunday",
+        "partOfDay": "Morning",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.26,
+        "stress": 0.71,
+        "focusCapacity": 0.54,
+        "sleepHoursLastNight": 3.7,
+        "sleepRecovery": 0.54,
+        "motivation": 0.34,
+        "backlogPressure": 0.61,
+        "activeContexts": [
+          "Social",
+          "Health",
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.55,
+        "familyInterruptionsExpected": 3,
+        "locationType": "Coworking"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_3204344",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.51,
+          "deadlineHoursLeft": 9,
+          "score": {
+            "totalScore": 2.63,
+            "goalImpact": 1.0,
+            "urgency": 0.97,
+            "energyMatch": 0.51,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.47
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_9615842",
+          "title": "Clear small admin tasks",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.27,
+          "deadlineHoursLeft": 148,
+          "score": {
+            "totalScore": 2.47,
+            "goalImpact": 0.62,
+            "urgency": 0.72,
+            "energyMatch": 0.66,
+            "completionBias": 0.66,
+            "frictionPenalty": 0.28
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_8865056",
+          "title": "Stretch for 15 minutes",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.43,
+          "deadlineHoursLeft": 41,
+          "score": {
+            "totalScore": 2.32,
+            "goalImpact": 0.95,
+            "urgency": 0.74,
+            "energyMatch": 0.38,
+            "completionBias": 0.43,
+            "frictionPenalty": 0.3
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_1789652",
+          "title": "Stretch for 15 minutes",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.43,
+          "deadlineHoursLeft": 79,
+          "score": {
+            "totalScore": 2.09,
+            "goalImpact": 1.0,
+            "urgency": 0.71,
+            "energyMatch": 0.39,
+            "completionBias": 0.33,
+            "frictionPenalty": 0.55
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_4615505",
+          "title": "Clear small admin tasks",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.91,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 1.83,
+            "goalImpact": 0.61,
+            "urgency": 1.0,
+            "energyMatch": 0.18,
+            "completionBias": 0.39,
+            "frictionPenalty": 0.58
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_3264463",
+          "title": "Plan tomorrow",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "High",
+          "ambiguity": 0.35,
+          "deadlineHoursLeft": 20,
+          "score": {
+            "totalScore": 1.78,
+            "goalImpact": 0.44,
+            "urgency": 1.0,
+            "energyMatch": 0.29,
+            "completionBias": 0.24,
+            "frictionPenalty": 0.69
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_1057408",
+          "title": "Stop screen time by 22:30",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.59,
+          "deadlineHoursLeft": 191,
+          "score": {
+            "totalScore": 1.65,
+            "goalImpact": 0.63,
+            "urgency": 0.66,
+            "energyMatch": 0.35,
+            "completionBias": 0.44,
+            "frictionPenalty": 0.59
+          },
+          "reasonCodes": [
+            "EasyWin"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_9615842",
+        "title": "Clear small admin tasks",
+        "relatedGoalId": "goal_stability",
+        "reasonCodes": [
+          "DeadlineNear",
+          "EasyWin",
+          "ContextFit"
+        ],
+        "deterministicRank": 2,
+        "score": 2.47
+      },
+      "recentHistory": [
+        "slept badly",
+        "worked late yesterday",
+        "postponed one complex task yesterday",
+        "had an unplanned family interruption",
+        "felt overloaded after meetings",
+        "had low motivation after lunch",
+        "finished a small task and regained momentum",
+        "followed a structured routine this morning"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 17,
+        "missedTasksLast7Days": 15,
+        "positiveFeedbackRate": 0.49,
+        "negativeFeedbackRate": 0.27,
+        "recommendationAcceptanceRate": 0.42
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_010",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-06-11T14:05:00",
+        "dayOfWeek": "Thursday",
+        "partOfDay": "Afternoon",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.35,
+        "stress": 0.65,
+        "focusCapacity": 0.49,
+        "sleepHoursLastNight": 3.9,
+        "sleepRecovery": 0.64,
+        "motivation": 0.42,
+        "backlogPressure": 0.3,
+        "activeContexts": [
+          "Work",
+          "Health"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 3,
+        "commute": false,
+        "weatherImpact": 0.17,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Coworking"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_2056175",
+          "title": "Set bedtime alarm",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.41,
+          "deadlineHoursLeft": 28,
+          "score": {
+            "totalScore": 2.39,
+            "goalImpact": 0.66,
+            "urgency": 0.94,
+            "energyMatch": 0.63,
+            "completionBias": 0.45,
+            "frictionPenalty": 0.25
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_1847308",
+          "title": "Prepare room for sleep",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "High",
+          "ambiguity": 0.59,
+          "deadlineHoursLeft": 37,
+          "score": {
+            "totalScore": 2.19,
+            "goalImpact": 0.71,
+            "urgency": 1.0,
+            "energyMatch": 0.43,
+            "completionBias": 0.26,
+            "frictionPenalty": 0.63
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "LowEnergyMismatch"
+          ]
+        },
+        {
+          "taskId": "task_5843259",
+          "title": "Plan tomorrow",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.24,
+          "deadlineHoursLeft": 69,
+          "score": {
+            "totalScore": 2.13,
+            "goalImpact": 0.52,
+            "urgency": 0.81,
+            "energyMatch": 0.56,
+            "completionBias": 0.54,
+            "frictionPenalty": 0.28
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin"
+          ]
+        },
+        {
+          "taskId": "task_3418801",
+          "title": "Tidy workspace",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.61,
+          "deadlineHoursLeft": 22,
+          "score": {
+            "totalScore": 2.0,
+            "goalImpact": 0.6,
+            "urgency": 0.83,
+            "energyMatch": 0.41,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.43
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_4272756",
+          "title": "Prepare healthy lunch",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.29,
+          "deadlineHoursLeft": 243,
+          "score": {
+            "totalScore": 1.69,
+            "goalImpact": 0.97,
+            "urgency": 0.29,
+            "energyMatch": 0.4,
+            "completionBias": 0.43,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "GoalHigh"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_1847308",
+        "title": "Prepare room for sleep",
+        "relatedGoalId": "goal_sleep",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear",
+          "LowEnergyMismatch"
+        ],
+        "deterministicRank": 2,
+        "score": 2.19
+      },
+      "recentHistory": [
+        "slept badly",
+        "worked late yesterday",
+        "postponed one complex task yesterday",
+        "skipped one focus block yesterday"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 19,
+        "missedTasksLast7Days": 13,
+        "positiveFeedbackRate": 0.84,
+        "negativeFeedbackRate": 0.29,
+        "recommendationAcceptanceRate": 0.69
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_011",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-10-18T02:55:00",
+        "dayOfWeek": "Sunday",
+        "partOfDay": "LateNight",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.28,
+        "stress": 0.65,
+        "focusCapacity": 0.35,
+        "sleepHoursLastNight": 5.7,
+        "sleepRecovery": 0.54,
+        "motivation": 0.58,
+        "backlogPressure": 0.0,
+        "activeContexts": [
+          "Family"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.36,
+        "familyInterruptionsExpected": 3,
+        "locationType": "Home"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_1249183",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.35,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 2.71,
+            "goalImpact": 0.98,
+            "urgency": 0.99,
+            "energyMatch": 0.45,
+            "completionBias": 0.48,
+            "frictionPenalty": 0.29
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_7731871",
+          "title": "Prepare healthy lunch",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.78,
+          "deadlineHoursLeft": 9,
+          "score": {
+            "totalScore": 2.28,
+            "goalImpact": 1.0,
+            "urgency": 0.97,
+            "energyMatch": 0.27,
+            "completionBias": 0.2,
+            "frictionPenalty": 0.56
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_5062777",
+          "title": "Log sleep routine",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.41,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.15,
+            "goalImpact": 0.58,
+            "urgency": 0.95,
+            "energyMatch": 0.46,
+            "completionBias": 0.49,
+            "frictionPenalty": 0.43
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_6179661",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.43,
+          "deadlineHoursLeft": 261,
+          "score": {
+            "totalScore": 1.87,
+            "goalImpact": 0.97,
+            "urgency": 0.23,
+            "energyMatch": 0.48,
+            "completionBias": 0.51,
+            "frictionPenalty": 0.31
+          },
+          "reasonCodes": [
+            "GoalHigh"
+          ]
+        },
+        {
+          "taskId": "task_1181514",
+          "title": "Process backlog items",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "High",
+          "ambiguity": 0.91,
+          "deadlineHoursLeft": 24,
+          "score": {
+            "totalScore": 1.54,
+            "goalImpact": 0.62,
+            "urgency": 0.91,
+            "energyMatch": 0.26,
+            "completionBias": 0.19,
+            "frictionPenalty": 0.72
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_9350216",
+          "title": "Tidy workspace",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.51,
+          "deadlineHoursLeft": 281,
+          "score": {
+            "totalScore": 1.5,
+            "goalImpact": 0.67,
+            "urgency": 0.05,
+            "energyMatch": 0.5,
+            "completionBias": 0.47,
+            "frictionPenalty": 0.25
+          },
+          "reasonCodes": [
+            "EasyWin"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_7731871",
+        "title": "Prepare healthy lunch",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 2,
+        "score": 2.28
+      },
+      "recentHistory": [
+        "had an unplanned family interruption",
+        "finished a small task and regained momentum",
+        "slept badly"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 8,
+        "missedTasksLast7Days": 11,
+        "positiveFeedbackRate": 0.64,
+        "negativeFeedbackRate": 0.41,
+        "recommendationAcceptanceRate": 0.75
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000756_012",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000756",
+        "archetype": "RecoveringAfterBurnout",
+        "age": 30,
+        "gender": "Female",
+        "occupation": "Analyst",
+        "traits": {
+          "discipline": 0.62,
+          "anxiety": 0.6,
+          "conscientiousness": 0.62,
+          "impulsivity": 0.26,
+          "socialNeed": 0.49
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.57,
+          "sleepDebtImpact": 0.71,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_sleep",
+            "title": "Stabilize sleep schedule",
+            "importance": 0.62,
+            "horizon": "Week",
+            "progress": 0.3
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 1.0,
+            "horizon": "Quarter",
+            "progress": 0.74
+          },
+          {
+            "goalId": "goal_stability",
+            "title": "Reduce daily chaos",
+            "importance": 0.57,
+            "horizon": "Quarter",
+            "progress": 0.54
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-03-06T03:20:00",
+        "dayOfWeek": "Friday",
+        "partOfDay": "LateNight",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.33,
+        "stress": 0.52,
+        "focusCapacity": 0.52,
+        "sleepHoursLastNight": 5.9,
+        "sleepRecovery": 0.72,
+        "motivation": 0.75,
+        "backlogPressure": 0.48,
+        "activeContexts": [
+          "Recovery"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 2,
+        "commute": false,
+        "weatherImpact": 0.44,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Office"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_5824470",
+          "title": "Go for a 30-minute walk",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.42,
+          "deadlineHoursLeft": 61,
+          "score": {
+            "totalScore": 2.69,
+            "goalImpact": 1.0,
+            "urgency": 0.8,
+            "energyMatch": 0.53,
+            "completionBias": 0.44,
+            "frictionPenalty": 0.31
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_7181459",
+          "title": "Tidy workspace",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.37,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.6,
+            "goalImpact": 0.64,
+            "urgency": 1.0,
+            "energyMatch": 0.67,
+            "completionBias": 0.54,
+            "frictionPenalty": 0.21
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_8775820",
+          "title": "Clear small admin tasks",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.46,
+          "deadlineHoursLeft": 8,
+          "score": {
+            "totalScore": 2.27,
+            "goalImpact": 0.48,
+            "urgency": 0.9,
+            "energyMatch": 0.71,
+            "completionBias": 0.38,
+            "frictionPenalty": 0.21
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_3304029",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.61,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.2,
+            "goalImpact": 1.0,
+            "urgency": 1.0,
+            "energyMatch": 0.43,
+            "completionBias": 0.18,
+            "frictionPenalty": 0.86
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_9704901",
+          "title": "Set bedtime alarm",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.29,
+          "deadlineHoursLeft": 20,
+          "score": {
+            "totalScore": 1.95,
+            "goalImpact": 0.47,
+            "urgency": 0.98,
+            "energyMatch": 0.32,
+            "completionBias": 0.29,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_4301675",
+          "title": "Prepare room for sleep",
+          "relatedGoalId": "goal_sleep",
+          "estimatedEffort": "High",
+          "ambiguity": 0.62,
+          "deadlineHoursLeft": 31,
+          "score": {
+            "totalScore": 1.84,
+            "goalImpact": 0.51,
+            "urgency": 0.94,
+            "energyMatch": 0.32,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.65
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "RecoveryCritical"
+          ]
+        },
+        {
+          "taskId": "task_1867114",
+          "title": "Clear small admin tasks",
+          "relatedGoalId": "goal_stability",
+          "estimatedEffort": "High",
+          "ambiguity": 0.87,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 1.72,
+            "goalImpact": 0.62,
+            "urgency": 0.96,
+            "energyMatch": 0.21,
+            "completionBias": 0.35,
+            "frictionPenalty": 0.85
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "HighFriction",
+            "RecoveryCritical"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_5824470",
+        "title": "Go for a 30-minute walk",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 1,
+        "score": 2.69
+      },
+      "recentHistory": [
+        "accepted two short recommendations this week",
+        "worked late yesterday",
+        "slept badly",
+        "completed a workout two days ago",
+        "missed an evening routine twice this week"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 18,
+        "missedTasksLast7Days": 16,
+        "positiveFeedbackRate": 0.57,
+        "negativeFeedbackRate": 0.31,
+        "recommendationAcceptanceRate": 0.64
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    }
+  ]
+}

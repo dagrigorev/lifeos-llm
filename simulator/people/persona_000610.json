@@ -1,0 +1,2295 @@
+{
+  "datasetName": "lifeos_people_1000",
+  "version": "1.0.0",
+  "personId": "persona_000610",
+  "recordCount": 12,
+  "persona": {
+    "personaId": "persona_000610",
+    "archetype": "HealthFocusedAthlete",
+    "age": 41,
+    "gender": "Male",
+    "occupation": "Fitness Instructor",
+    "traits": {
+      "discipline": 0.7,
+      "anxiety": 0.32,
+      "conscientiousness": 0.69,
+      "impulsivity": 0.18,
+      "socialNeed": 0.69
+    },
+    "behaviorModel": {
+      "deadlineSensitivity": 0.41,
+      "sleepDebtImpact": 0.41,
+      "prefersShortTasksWhenStressed": false,
+      "avoidsAmbiguousTasks": true
+    },
+    "goals": [
+      {
+        "goalId": "goal_fitness",
+        "title": "Improve fitness",
+        "importance": 0.61,
+        "horizon": "Month",
+        "progress": 0.38
+      },
+      {
+        "goalId": "goal_health",
+        "title": "Improve overall health",
+        "importance": 0.84,
+        "horizon": "Quarter",
+        "progress": 0.16
+      }
+    ]
+  },
+  "records": [
+    {
+      "requestId": "sim_req_000610_001",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-11-28T07:40:00",
+        "dayOfWeek": "Saturday",
+        "partOfDay": "EarlyMorning",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.44,
+        "stress": 0.29,
+        "focusCapacity": 0.73,
+        "sleepHoursLastNight": 6.1,
+        "sleepRecovery": 0.74,
+        "motivation": 0.54,
+        "backlogPressure": 0.4,
+        "activeContexts": [
+          "Admin"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.0,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Outside"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_0081723",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.53,
+          "deadlineHoursLeft": 6,
+          "score": {
+            "totalScore": 2.8,
+            "goalImpact": 0.79,
+            "urgency": 1.0,
+            "energyMatch": 0.74,
+            "completionBias": 0.51,
+            "frictionPenalty": 0.31
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_6639936",
+          "title": "Prepare healthy lunch",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.5,
+          "deadlineHoursLeft": 81,
+          "score": {
+            "totalScore": 2.21,
+            "goalImpact": 0.87,
+            "urgency": 0.83,
+            "energyMatch": 0.47,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.65
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_8447048",
+          "title": "Stretch for 15 minutes",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.29,
+          "deadlineHoursLeft": 13,
+          "score": {
+            "totalScore": 2.06,
+            "goalImpact": 0.78,
+            "urgency": 0.98,
+            "energyMatch": 0.46,
+            "completionBias": 0.24,
+            "frictionPenalty": 0.58
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "FocusWindow"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_0081723",
+        "title": "Drink water and log it",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 1,
+        "score": 2.8
+      },
+      "recentHistory": [
+        "completed a workout two days ago",
+        "postponed one complex task yesterday",
+        "skipped one focus block yesterday",
+        "caught up on small admin items",
+        "had low motivation after lunch"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 22,
+        "missedTasksLast7Days": 8,
+        "positiveFeedbackRate": 0.4,
+        "negativeFeedbackRate": 0.12,
+        "recommendationAcceptanceRate": 0.66
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_002",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-07-03T20:30:00",
+        "dayOfWeek": "Friday",
+        "partOfDay": "Evening",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.51,
+        "stress": 0.41,
+        "focusCapacity": 0.54,
+        "sleepHoursLastNight": 7.7,
+        "sleepRecovery": 1.0,
+        "motivation": 0.83,
+        "backlogPressure": 0.43,
+        "activeContexts": [
+          "Health",
+          "Recovery"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 3,
+        "commute": false,
+        "weatherImpact": 0.36,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Office"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_3356581",
+          "title": "Stretch for 15 minutes",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.37,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.48,
+            "goalImpact": 0.92,
+            "urgency": 0.86,
+            "energyMatch": 0.52,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.4
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_6952122",
+          "title": "Stretch for 15 minutes",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.45,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.42,
+            "goalImpact": 0.92,
+            "urgency": 0.95,
+            "energyMatch": 0.64,
+            "completionBias": 0.33,
+            "frictionPenalty": 0.52
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_3404812",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.33,
+          "deadlineHoursLeft": 10,
+          "score": {
+            "totalScore": 2.16,
+            "goalImpact": 0.8,
+            "urgency": 0.79,
+            "energyMatch": 0.66,
+            "completionBias": 0.41,
+            "frictionPenalty": 0.5
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_3073149",
+          "title": "Stretch for 15 minutes",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.36,
+          "deadlineHoursLeft": 25,
+          "score": {
+            "totalScore": 1.99,
+            "goalImpact": 0.79,
+            "urgency": 1.0,
+            "energyMatch": 0.44,
+            "completionBias": 0.29,
+            "frictionPenalty": 0.65
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_6952122",
+        "title": "Stretch for 15 minutes",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.42
+      },
+      "recentHistory": [
+        "caught up on small admin items",
+        "felt overloaded after meetings",
+        "completed paperwork this morning"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 27,
+        "missedTasksLast7Days": 10,
+        "positiveFeedbackRate": 0.77,
+        "negativeFeedbackRate": 0.27,
+        "recommendationAcceptanceRate": 0.47
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_003",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-11-30T18:55:00",
+        "dayOfWeek": "Monday",
+        "partOfDay": "Evening",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.34,
+        "stress": 0.37,
+        "focusCapacity": 0.62,
+        "sleepHoursLastNight": 3.6,
+        "sleepRecovery": 0.48,
+        "motivation": 0.61,
+        "backlogPressure": 0.53,
+        "activeContexts": [
+          "Work",
+          "Admin"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 3,
+        "commute": false,
+        "weatherImpact": 0.16,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Transit"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_6775129",
+          "title": "Log workout stats",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.46,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.6,
+            "goalImpact": 0.74,
+            "urgency": 0.88,
+            "energyMatch": 0.68,
+            "completionBias": 0.56,
+            "frictionPenalty": 0.35
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_4809900",
+          "title": "Prepare healthy lunch",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.34,
+          "deadlineHoursLeft": 21,
+          "score": {
+            "totalScore": 2.34,
+            "goalImpact": 0.84,
+            "urgency": 0.99,
+            "energyMatch": 0.39,
+            "completionBias": 0.27,
+            "frictionPenalty": 0.51
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_0640669",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.61,
+          "deadlineHoursLeft": 24,
+          "score": {
+            "totalScore": 2.31,
+            "goalImpact": 0.79,
+            "urgency": 0.97,
+            "energyMatch": 0.45,
+            "completionBias": 0.45,
+            "frictionPenalty": 0.5
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_0761322",
+          "title": "Prepare gym bag",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.51,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.26,
+            "goalImpact": 0.61,
+            "urgency": 1.0,
+            "energyMatch": 0.51,
+            "completionBias": 0.4,
+            "frictionPenalty": 0.46
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_3921574",
+          "title": "Do mobility routine",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.49,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.01,
+            "goalImpact": 0.53,
+            "urgency": 1.0,
+            "energyMatch": 0.51,
+            "completionBias": 0.34,
+            "frictionPenalty": 0.6
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_3921574",
+        "title": "Do mobility routine",
+        "relatedGoalId": "goal_fitness",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 5,
+        "score": 2.01
+      },
+      "recentHistory": [
+        "slept badly",
+        "worked late yesterday",
+        "postponed one complex task yesterday",
+        "followed a structured routine this morning",
+        "completed a workout two days ago",
+        "felt overloaded after meetings"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 13,
+        "missedTasksLast7Days": 12,
+        "positiveFeedbackRate": 0.44,
+        "negativeFeedbackRate": 0.19,
+        "recommendationAcceptanceRate": 0.58
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_004",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-05-11T21:30:00",
+        "dayOfWeek": "Monday",
+        "partOfDay": "Evening",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.67,
+        "stress": 0.2,
+        "focusCapacity": 0.66,
+        "sleepHoursLastNight": 8.7,
+        "sleepRecovery": 1.0,
+        "motivation": 0.75,
+        "backlogPressure": 0.45,
+        "activeContexts": [
+          "Finance",
+          "Work"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 3,
+        "commute": false,
+        "weatherImpact": 0.47,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Home"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_8005421",
+          "title": "Stretch for 15 minutes",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.45,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.69,
+            "goalImpact": 0.85,
+            "urgency": 1.0,
+            "energyMatch": 0.76,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.51
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_9689487",
+          "title": "Prepare gym bag",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.41,
+          "deadlineHoursLeft": 61,
+          "score": {
+            "totalScore": 2.67,
+            "goalImpact": 0.65,
+            "urgency": 0.77,
+            "energyMatch": 0.94,
+            "completionBias": 0.47,
+            "frictionPenalty": 0.22
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_4679730",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.26,
+          "deadlineHoursLeft": 41,
+          "score": {
+            "totalScore": 2.62,
+            "goalImpact": 0.95,
+            "urgency": 0.84,
+            "energyMatch": 0.88,
+            "completionBias": 0.29,
+            "frictionPenalty": 0.31
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "ContextFit",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_2282923",
+          "title": "Prepare healthy lunch",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.76,
+          "deadlineHoursLeft": 8,
+          "score": {
+            "totalScore": 2.57,
+            "goalImpact": 0.76,
+            "urgency": 0.98,
+            "energyMatch": 0.77,
+            "completionBias": 0.34,
+            "frictionPenalty": 0.51
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "FocusWindow"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_8005421",
+        "title": "Stretch for 15 minutes",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 1,
+        "score": 2.69
+      },
+      "recentHistory": [
+        "accepted two short recommendations this week",
+        "missed an evening routine twice this week",
+        "slept badly",
+        "worked late yesterday",
+        "had low motivation after lunch"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 22,
+        "missedTasksLast7Days": 16,
+        "positiveFeedbackRate": 0.7,
+        "negativeFeedbackRate": 0.19,
+        "recommendationAcceptanceRate": 0.62
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_005",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-03-19T14:55:00",
+        "dayOfWeek": "Thursday",
+        "partOfDay": "Afternoon",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.65,
+        "stress": 0.25,
+        "focusCapacity": 0.64,
+        "sleepHoursLastNight": 7.3,
+        "sleepRecovery": 1.0,
+        "motivation": 0.53,
+        "backlogPressure": 0.5,
+        "activeContexts": [
+          "Work",
+          "Recovery",
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 3,
+        "commute": true,
+        "weatherImpact": 0.23,
+        "familyInterruptionsExpected": 2,
+        "locationType": "Coworking"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_9259525",
+          "title": "Go for a 30-minute walk",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.56,
+          "deadlineHoursLeft": 10,
+          "score": {
+            "totalScore": 3.13,
+            "goalImpact": 0.91,
+            "urgency": 0.99,
+            "energyMatch": 0.94,
+            "completionBias": 0.6,
+            "frictionPenalty": 0.61
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_8422609",
+          "title": "Complete workout session",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.43,
+          "deadlineHoursLeft": 82,
+          "score": {
+            "totalScore": 2.65,
+            "goalImpact": 0.77,
+            "urgency": 0.81,
+            "energyMatch": 0.82,
+            "completionBias": 0.55,
+            "frictionPenalty": 0.27
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_8524066",
+          "title": "Log workout stats",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.59,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 2.25,
+            "goalImpact": 0.53,
+            "urgency": 0.97,
+            "energyMatch": 0.67,
+            "completionBias": 0.48,
+            "frictionPenalty": 0.56
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_5829776",
+          "title": "Take recovery walk",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "High",
+          "ambiguity": 0.87,
+          "deadlineHoursLeft": 23,
+          "score": {
+            "totalScore": 2.18,
+            "goalImpact": 0.62,
+            "urgency": 1.0,
+            "energyMatch": 0.74,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.79
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_9183365",
+          "title": "Take recovery walk",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.27,
+          "deadlineHoursLeft": 129,
+          "score": {
+            "totalScore": 1.78,
+            "goalImpact": 0.53,
+            "urgency": 0.66,
+            "energyMatch": 0.62,
+            "completionBias": 0.29,
+            "frictionPenalty": 0.34
+          },
+          "reasonCodes": [
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_3633377",
+          "title": "Do mobility routine",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.33,
+          "deadlineHoursLeft": 292,
+          "score": {
+            "totalScore": 1.56,
+            "goalImpact": 0.54,
+            "urgency": 0.03,
+            "energyMatch": 0.87,
+            "completionBias": 0.41,
+            "frictionPenalty": 0.21
+          },
+          "reasonCodes": [
+            "EasyWin",
+            "ContextFit"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_9259525",
+        "title": "Go for a 30-minute walk",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 1,
+        "score": 3.13
+      },
+      "recentHistory": [
+        "had an unplanned family interruption",
+        "completed a workout two days ago",
+        "woke up later than planned"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 19,
+        "missedTasksLast7Days": 6,
+        "positiveFeedbackRate": 0.7,
+        "negativeFeedbackRate": 0.3,
+        "recommendationAcceptanceRate": 0.44
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_006",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-07-06T18:00:00",
+        "dayOfWeek": "Monday",
+        "partOfDay": "Evening",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.53,
+        "stress": 0.37,
+        "focusCapacity": 0.34,
+        "sleepHoursLastNight": 8.8,
+        "sleepRecovery": 1.0,
+        "motivation": 0.46,
+        "backlogPressure": 0.2,
+        "activeContexts": [
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 2,
+        "commute": false,
+        "weatherImpact": 0.5,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Coworking"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_2423920",
+          "title": "Prepare healthy lunch",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.28,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 3.22,
+            "goalImpact": 0.94,
+            "urgency": 1.0,
+            "energyMatch": 0.87,
+            "completionBias": 0.57,
+            "frictionPenalty": 0.27
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_4812776",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.29,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.7,
+            "goalImpact": 0.8,
+            "urgency": 0.95,
+            "energyMatch": 0.93,
+            "completionBias": 0.51,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_6412294",
+          "title": "Log workout stats",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.53,
+          "deadlineHoursLeft": 152,
+          "score": {
+            "totalScore": 2.08,
+            "goalImpact": 0.68,
+            "urgency": 0.5,
+            "energyMatch": 0.72,
+            "completionBias": 0.5,
+            "frictionPenalty": 0.44
+          },
+          "reasonCodes": [
+            "ContextFit"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_4812776",
+        "title": "Drink water and log it",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear",
+          "EasyWin"
+        ],
+        "deterministicRank": 2,
+        "score": 2.7
+      },
+      "recentHistory": [
+        "completed paperwork this morning",
+        "missed an evening routine twice this week",
+        "worked late yesterday",
+        "caught up on small admin items",
+        "finished a small task and regained momentum"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 21,
+        "missedTasksLast7Days": 3,
+        "positiveFeedbackRate": 0.6,
+        "negativeFeedbackRate": 0.26,
+        "recommendationAcceptanceRate": 0.66
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_007",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-02-01T17:50:00",
+        "dayOfWeek": "Sunday",
+        "partOfDay": "Afternoon",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.75,
+        "stress": 0.28,
+        "focusCapacity": 0.68,
+        "sleepHoursLastNight": 8.7,
+        "sleepRecovery": 1.0,
+        "motivation": 0.57,
+        "backlogPressure": 0.51,
+        "activeContexts": [
+          "Social",
+          "Admin"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.04,
+        "familyInterruptionsExpected": 2,
+        "locationType": "Outside"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_9349297",
+          "title": "Complete workout session",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.14,
+          "deadlineHoursLeft": 33,
+          "score": {
+            "totalScore": 2.97,
+            "goalImpact": 0.65,
+            "urgency": 1.0,
+            "energyMatch": 1.0,
+            "completionBias": 0.58,
+            "frictionPenalty": 0.13
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_4512516",
+          "title": "Go for a 30-minute walk",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.49,
+          "deadlineHoursLeft": 23,
+          "score": {
+            "totalScore": 2.76,
+            "goalImpact": 0.8,
+            "urgency": 0.91,
+            "energyMatch": 0.87,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.56
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_5835610",
+          "title": "Stretch for 15 minutes",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.5,
+          "deadlineHoursLeft": 19,
+          "score": {
+            "totalScore": 2.59,
+            "goalImpact": 0.81,
+            "urgency": 0.9,
+            "energyMatch": 0.89,
+            "completionBias": 0.32,
+            "frictionPenalty": 0.5
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_8908296",
+          "title": "Take recovery walk",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "High",
+          "ambiguity": 0.81,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.37,
+            "goalImpact": 0.59,
+            "urgency": 1.0,
+            "energyMatch": 0.82,
+            "completionBias": 0.26,
+            "frictionPenalty": 0.74
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "HighFriction",
+            "FocusWindow"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_4512516",
+        "title": "Go for a 30-minute walk",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.76
+      },
+      "recentHistory": [
+        "had an unplanned family interruption",
+        "avoided a high-friction task last night",
+        "slept badly",
+        "completed a workout two days ago",
+        "felt overloaded after meetings",
+        "finished a small task and regained momentum"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 16,
+        "missedTasksLast7Days": 11,
+        "positiveFeedbackRate": 0.55,
+        "negativeFeedbackRate": 0.38,
+        "recommendationAcceptanceRate": 0.62
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_008",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-03-17T06:40:00",
+        "dayOfWeek": "Tuesday",
+        "partOfDay": "EarlyMorning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.56,
+        "stress": 0.46,
+        "focusCapacity": 0.6,
+        "sleepHoursLastNight": 8.5,
+        "sleepRecovery": 1.0,
+        "motivation": 0.56,
+        "backlogPressure": 0.47,
+        "activeContexts": [
+          "Recovery",
+          "Admin"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.41,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Home"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_3538298",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.53,
+          "deadlineHoursLeft": 65,
+          "score": {
+            "totalScore": 2.69,
+            "goalImpact": 0.91,
+            "urgency": 0.76,
+            "energyMatch": 0.76,
+            "completionBias": 0.6,
+            "frictionPenalty": 0.34
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_9491933",
+          "title": "Take recovery walk",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.41,
+          "deadlineHoursLeft": 5,
+          "score": {
+            "totalScore": 2.5,
+            "goalImpact": 0.67,
+            "urgency": 1.0,
+            "energyMatch": 0.68,
+            "completionBias": 0.33,
+            "frictionPenalty": 0.47
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_0258177",
+          "title": "Take recovery walk",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.53,
+          "deadlineHoursLeft": 17,
+          "score": {
+            "totalScore": 2.39,
+            "goalImpact": 0.58,
+            "urgency": 0.95,
+            "energyMatch": 0.61,
+            "completionBias": 0.46,
+            "frictionPenalty": 0.42
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_9964404",
+          "title": "Take recovery walk",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.19,
+          "deadlineHoursLeft": 13,
+          "score": {
+            "totalScore": 2.35,
+            "goalImpact": 0.55,
+            "urgency": 0.91,
+            "energyMatch": 0.86,
+            "completionBias": 0.49,
+            "frictionPenalty": 0.32
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_2543995",
+          "title": "Log workout stats",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.6,
+          "deadlineHoursLeft": 5,
+          "score": {
+            "totalScore": 2.24,
+            "goalImpact": 0.55,
+            "urgency": 0.94,
+            "energyMatch": 0.7,
+            "completionBias": 0.34,
+            "frictionPenalty": 0.59
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_3538298",
+        "title": "Book medical checkup",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 1,
+        "score": 2.69
+      },
+      "recentHistory": [
+        "slept badly",
+        "ignored one health-related suggestion yesterday",
+        "missed an evening routine twice this week",
+        "felt overloaded after meetings",
+        "completed a workout two days ago"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 24,
+        "missedTasksLast7Days": 13,
+        "positiveFeedbackRate": 0.55,
+        "negativeFeedbackRate": 0.3,
+        "recommendationAcceptanceRate": 0.47
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_009",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-05-13T11:10:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "Morning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.87,
+        "stress": 0.35,
+        "focusCapacity": 0.3,
+        "sleepHoursLastNight": 10.2,
+        "sleepRecovery": 1.0,
+        "motivation": 0.93,
+        "backlogPressure": 0.39,
+        "activeContexts": [
+          "Health",
+          "Family"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 3,
+        "commute": false,
+        "weatherImpact": 0.32,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_8688372",
+          "title": "Go for a 30-minute walk",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.13,
+          "deadlineHoursLeft": 13,
+          "score": {
+            "totalScore": 3.06,
+            "goalImpact": 0.85,
+            "urgency": 1.0,
+            "energyMatch": 1.0,
+            "completionBias": 0.41,
+            "frictionPenalty": 0.14
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_2381265",
+          "title": "Take recovery walk",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.4,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.93,
+            "goalImpact": 0.65,
+            "urgency": 0.99,
+            "energyMatch": 1.0,
+            "completionBias": 0.59,
+            "frictionPenalty": 0.22
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_8459909",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.66,
+          "deadlineHoursLeft": 236,
+          "score": {
+            "totalScore": 1.86,
+            "goalImpact": 0.76,
+            "urgency": 0.28,
+            "energyMatch": 0.86,
+            "completionBias": 0.34,
+            "frictionPenalty": 0.55
+          },
+          "reasonCodes": [
+            "GoalHigh"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_2381265",
+        "title": "Take recovery walk",
+        "relatedGoalId": "goal_fitness",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.93
+      },
+      "recentHistory": [
+        "finished a small task and regained momentum",
+        "worked late yesterday",
+        "missed an evening routine twice this week",
+        "had an unplanned family interruption",
+        "woke up later than planned"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 10,
+        "missedTasksLast7Days": 12,
+        "positiveFeedbackRate": 0.58,
+        "negativeFeedbackRate": 0.25,
+        "recommendationAcceptanceRate": 0.51
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_010",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-08-28T04:50:00",
+        "dayOfWeek": "Friday",
+        "partOfDay": "LateNight",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.38,
+        "stress": 0.41,
+        "focusCapacity": 0.2,
+        "sleepHoursLastNight": 7.4,
+        "sleepRecovery": 1.0,
+        "motivation": 0.39,
+        "backlogPressure": 0.4,
+        "activeContexts": [
+          "Finance"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 4,
+        "commute": false,
+        "weatherImpact": 0.51,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Transit"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_9428844",
+          "title": "Drink water and log it",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.42,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.71,
+            "goalImpact": 0.71,
+            "urgency": 1.0,
+            "energyMatch": 0.68,
+            "completionBias": 0.54,
+            "frictionPenalty": 0.19
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_2969741",
+          "title": "Stretch for 15 minutes",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.23,
+          "deadlineHoursLeft": 163,
+          "score": {
+            "totalScore": 2.43,
+            "goalImpact": 1.0,
+            "urgency": 0.52,
+            "energyMatch": 0.7,
+            "completionBias": 0.63,
+            "frictionPenalty": 0.27
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "EasyWin",
+            "ContextFit"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_9428844",
+        "title": "Drink water and log it",
+        "relatedGoalId": "goal_health",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 1,
+        "score": 2.71
+      },
+      "recentHistory": [
+        "completed a workout two days ago",
+        "finished a small task and regained momentum",
+        "postponed one complex task yesterday",
+        "accepted two short recommendations this week",
+        "completed paperwork this morning"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 15,
+        "missedTasksLast7Days": 8,
+        "positiveFeedbackRate": 0.72,
+        "negativeFeedbackRate": 0.32,
+        "recommendationAcceptanceRate": 0.43
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_011",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-03-13T21:45:00",
+        "dayOfWeek": "Friday",
+        "partOfDay": "Evening",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.67,
+        "stress": 0.07,
+        "focusCapacity": 0.71,
+        "sleepHoursLastNight": 6.8,
+        "sleepRecovery": 0.8,
+        "motivation": 0.68,
+        "backlogPressure": 0.55,
+        "activeContexts": [
+          "Health"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 3,
+        "commute": false,
+        "weatherImpact": 0.0,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_4334820",
+          "title": "Take recovery walk",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.38,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 3.13,
+            "goalImpact": 0.79,
+            "urgency": 1.0,
+            "energyMatch": 0.99,
+            "completionBias": 0.55,
+            "frictionPenalty": 0.28
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_4620626",
+          "title": "Prepare gym bag",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.33,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.16,
+            "goalImpact": 0.56,
+            "urgency": 1.0,
+            "energyMatch": 0.74,
+            "completionBias": 0.32,
+            "frictionPenalty": 0.36
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_3774322",
+          "title": "Go for a 30-minute walk",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.51,
+          "deadlineHoursLeft": 163,
+          "score": {
+            "totalScore": 2.15,
+            "goalImpact": 0.81,
+            "urgency": 0.52,
+            "energyMatch": 0.82,
+            "completionBias": 0.33,
+            "frictionPenalty": 0.58
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "FocusWindow"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_4620626",
+        "title": "Prepare gym bag",
+        "relatedGoalId": "goal_fitness",
+        "reasonCodes": [
+          "DeadlineNear",
+          "ContextFit",
+          "FocusWindow"
+        ],
+        "deterministicRank": 2,
+        "score": 2.16
+      },
+      "recentHistory": [
+        "completed paperwork this morning",
+        "missed an evening routine twice this week",
+        "had an unplanned family interruption",
+        "finished a small task and regained momentum",
+        "accepted two short recommendations this week"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 17,
+        "missedTasksLast7Days": 9,
+        "positiveFeedbackRate": 0.43,
+        "negativeFeedbackRate": 0.06,
+        "recommendationAcceptanceRate": 0.71
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000610_012",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000610",
+        "archetype": "HealthFocusedAthlete",
+        "age": 41,
+        "gender": "Male",
+        "occupation": "Fitness Instructor",
+        "traits": {
+          "discipline": 0.7,
+          "anxiety": 0.32,
+          "conscientiousness": 0.69,
+          "impulsivity": 0.18,
+          "socialNeed": 0.69
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.41,
+          "sleepDebtImpact": 0.41,
+          "prefersShortTasksWhenStressed": false,
+          "avoidsAmbiguousTasks": true
+        },
+        "goals": [
+          {
+            "goalId": "goal_fitness",
+            "title": "Improve fitness",
+            "importance": 0.61,
+            "horizon": "Month",
+            "progress": 0.38
+          },
+          {
+            "goalId": "goal_health",
+            "title": "Improve overall health",
+            "importance": 0.84,
+            "horizon": "Quarter",
+            "progress": 0.16
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "America/Chicago",
+        "locale": "en-US",
+        "localDateTime": "2026-12-26T10:20:00",
+        "dayOfWeek": "Saturday",
+        "partOfDay": "Morning",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.73,
+        "stress": 0.2,
+        "focusCapacity": 0.23,
+        "sleepHoursLastNight": 7.3,
+        "sleepRecovery": 1.0,
+        "motivation": 1.0,
+        "backlogPressure": 0.69,
+        "activeContexts": [
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.33,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_9424557",
+          "title": "Do mobility routine",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.33,
+          "deadlineHoursLeft": 19,
+          "score": {
+            "totalScore": 2.79,
+            "goalImpact": 0.71,
+            "urgency": 0.94,
+            "energyMatch": 1.0,
+            "completionBias": 0.45,
+            "frictionPenalty": 0.32
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "EasyWin",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_6605334",
+          "title": "Do mobility routine",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.44,
+          "deadlineHoursLeft": 62,
+          "score": {
+            "totalScore": 2.68,
+            "goalImpact": 0.7,
+            "urgency": 0.88,
+            "energyMatch": 0.8,
+            "completionBias": 0.43,
+            "frictionPenalty": 0.31
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_4219297",
+          "title": "Prepare gym bag",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.31,
+          "deadlineHoursLeft": 69,
+          "score": {
+            "totalScore": 2.64,
+            "goalImpact": 0.7,
+            "urgency": 0.69,
+            "energyMatch": 0.9,
+            "completionBias": 0.49,
+            "frictionPenalty": 0.26
+          },
+          "reasonCodes": [
+            "EasyWin",
+            "BacklogPressure",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_9674045",
+          "title": "Prepare healthy lunch",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.43,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.59,
+            "goalImpact": 0.72,
+            "urgency": 0.96,
+            "energyMatch": 0.93,
+            "completionBias": 0.37,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_6274858",
+          "title": "Prepare healthy lunch",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.58,
+          "deadlineHoursLeft": 5,
+          "score": {
+            "totalScore": 2.57,
+            "goalImpact": 0.86,
+            "urgency": 1.0,
+            "energyMatch": 0.81,
+            "completionBias": 0.34,
+            "frictionPenalty": 0.69
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_5286003",
+          "title": "Go for a 30-minute walk",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.67,
+          "deadlineHoursLeft": 13,
+          "score": {
+            "totalScore": 2.51,
+            "goalImpact": 0.83,
+            "urgency": 1.0,
+            "energyMatch": 0.68,
+            "completionBias": 0.39,
+            "frictionPenalty": 0.69
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_3103199",
+          "title": "Complete workout session",
+          "relatedGoalId": "goal_fitness",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.22,
+          "deadlineHoursLeft": 214,
+          "score": {
+            "totalScore": 2.42,
+            "goalImpact": 0.76,
+            "urgency": 0.4,
+            "energyMatch": 1.0,
+            "completionBias": 0.51,
+            "frictionPenalty": 0.16
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "EasyWin",
+            "BacklogPressure",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_2202841",
+          "title": "Book medical checkup",
+          "relatedGoalId": "goal_health",
+          "estimatedEffort": "High",
+          "ambiguity": 0.76,
+          "deadlineHoursLeft": 19,
+          "score": {
+            "totalScore": 2.29,
+            "goalImpact": 0.87,
+            "urgency": 1.0,
+            "energyMatch": 0.77,
+            "completionBias": 0.21,
+            "frictionPenalty": 0.71
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure",
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_9424557",
+        "title": "Do mobility routine",
+        "relatedGoalId": "goal_fitness",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 1,
+        "score": 2.79
+      },
+      "recentHistory": [
+        "had low motivation after lunch",
+        "worked late yesterday",
+        "followed a structured routine this morning",
+        "caught up on small admin items",
+        "missed an evening routine twice this week"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 27,
+        "missedTasksLast7Days": 11,
+        "positiveFeedbackRate": 0.51,
+        "negativeFeedbackRate": 0.29,
+        "recommendationAcceptanceRate": 0.58
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2461 @@
+{
+  "datasetName": "lifeos_people_1000",
+  "version": "1.0.0",
+  "personId": "persona_000275",
+  "recordCount": 12,
+  "persona": {
+    "personaId": "persona_000275",
+    "archetype": "FreelancerInChaos",
+    "age": 52,
+    "gender": "Male",
+    "occupation": "Content Creator",
+    "traits": {
+      "discipline": 0.38,
+      "anxiety": 0.54,
+      "conscientiousness": 0.47,
+      "impulsivity": 0.7,
+      "socialNeed": 0.48
+    },
+    "behaviorModel": {
+      "deadlineSensitivity": 0.67,
+      "sleepDebtImpact": 0.7,
+      "prefersShortTasksWhenStressed": true,
+      "avoidsAmbiguousTasks": false
+    },
+    "goals": [
+      {
+        "goalId": "goal_income",
+        "title": "Increase income",
+        "importance": 0.84,
+        "horizon": "Week",
+        "progress": 0.35
+      },
+      {
+        "goalId": "goal_finance",
+        "title": "Improve financial stability",
+        "importance": 0.8,
+        "horizon": "Month",
+        "progress": 0.11
+      },
+      {
+        "goalId": "goal_learning",
+        "title": "Learn a new skill",
+        "importance": 0.57,
+        "horizon": "Month",
+        "progress": 0.46
+      }
+    ]
+  },
+  "records": [
+    {
+      "requestId": "sim_req_000275_001",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-06-22T06:00:00",
+        "dayOfWeek": "Monday",
+        "partOfDay": "EarlyMorning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.33,
+        "stress": 0.66,
+        "focusCapacity": 0.78,
+        "sleepHoursLastNight": 6.0,
+        "sleepRecovery": 0.7,
+        "motivation": 0.72,
+        "backlogPressure": 0.59,
+        "activeContexts": [
+          "Learning",
+          "Recovery"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 0,
+        "commute": true,
+        "weatherImpact": 0.01,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Home"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_0698979",
+          "title": "Review monthly budget",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.58,
+          "deadlineHoursLeft": 31,
+          "score": {
+            "totalScore": 2.1,
+            "goalImpact": 0.82,
+            "urgency": 0.88,
+            "energyMatch": 0.39,
+            "completionBias": 0.29,
+            "frictionPenalty": 0.69
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "HighFriction",
+            "FocusWindow"
+          ]
+        },
+        {
+          "taskId": "task_1034284",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.32,
+          "deadlineHoursLeft": 24,
+          "score": {
+            "totalScore": 2.03,
+            "goalImpact": 0.49,
+            "urgency": 1.0,
+            "energyMatch": 0.58,
+            "completionBias": 0.29,
+            "frictionPenalty": 0.34
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin",
+            "RecoveryCritical"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_0698979",
+        "title": "Review monthly budget",
+        "relatedGoalId": "goal_finance",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 1,
+        "score": 2.1
+      },
+      "recentHistory": [
+        "slept badly",
+        "caught up on small admin items",
+        "missed an evening routine twice this week",
+        "completed paperwork this morning",
+        "worked late yesterday"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 21,
+        "missedTasksLast7Days": 19,
+        "positiveFeedbackRate": 0.65,
+        "negativeFeedbackRate": 0.51,
+        "recommendationAcceptanceRate": 0.6
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_002",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-06-23T15:05:00",
+        "dayOfWeek": "Tuesday",
+        "partOfDay": "Afternoon",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.57,
+        "stress": 0.57,
+        "focusCapacity": 0.23,
+        "sleepHoursLastNight": 8.5,
+        "sleepRecovery": 1.0,
+        "motivation": 0.39,
+        "backlogPressure": 0.66,
+        "activeContexts": [
+          "Learning",
+          "Work",
+          "Finance"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 2,
+        "commute": true,
+        "weatherImpact": 0.29,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_1599601",
+          "title": "Follow up with lead",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.19,
+          "deadlineHoursLeft": 140,
+          "score": {
+            "totalScore": 2.69,
+            "goalImpact": 0.88,
+            "urgency": 0.66,
+            "energyMatch": 1.0,
+            "completionBias": 0.23,
+            "frictionPenalty": 0.24
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_3996811",
+          "title": "Follow up with lead",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.33,
+          "deadlineHoursLeft": 37,
+          "score": {
+            "totalScore": 2.55,
+            "goalImpact": 1.0,
+            "urgency": 0.83,
+            "energyMatch": 0.65,
+            "completionBias": 0.23,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_3312840",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.32,
+          "deadlineHoursLeft": 127,
+          "score": {
+            "totalScore": 2.07,
+            "goalImpact": 0.6,
+            "urgency": 0.76,
+            "energyMatch": 0.79,
+            "completionBias": 0.23,
+            "frictionPenalty": 0.4
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "ContextFit"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_1599601",
+        "title": "Follow up with lead",
+        "relatedGoalId": "goal_income",
+        "reasonCodes": [
+          "GoalHigh",
+          "EasyWin"
+        ],
+        "deterministicRank": 1,
+        "score": 2.69
+      },
+      "recentHistory": [
+        "followed a structured routine this morning",
+        "postponed one complex task yesterday",
+        "finished a small task and regained momentum"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 12,
+        "missedTasksLast7Days": 14,
+        "positiveFeedbackRate": 0.6,
+        "negativeFeedbackRate": 0.42,
+        "recommendationAcceptanceRate": 0.38
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_003",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-06-04T05:10:00",
+        "dayOfWeek": "Thursday",
+        "partOfDay": "EarlyMorning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.3,
+        "stress": 0.51,
+        "focusCapacity": 0.14,
+        "sleepHoursLastNight": 7.2,
+        "sleepRecovery": 0.7,
+        "motivation": 0.55,
+        "backlogPressure": 0.63,
+        "activeContexts": [
+          "Work",
+          "Family"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 2,
+        "commute": true,
+        "weatherImpact": 0.0,
+        "familyInterruptionsExpected": 3,
+        "locationType": "Office"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_2238246",
+          "title": "Send invoice reminders",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.69,
+          "deadlineHoursLeft": 11,
+          "score": {
+            "totalScore": 2.4,
+            "goalImpact": 0.78,
+            "urgency": 0.96,
+            "energyMatch": 0.54,
+            "completionBias": 0.28,
+            "frictionPenalty": 0.46
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_4913227",
+          "title": "Review monthly budget",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.58,
+          "deadlineHoursLeft": 15,
+          "score": {
+            "totalScore": 2.38,
+            "goalImpact": 0.86,
+            "urgency": 0.95,
+            "energyMatch": 0.5,
+            "completionBias": 0.16,
+            "frictionPenalty": 0.41
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_8416040",
+          "title": "Review sales pipeline",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.32,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.26,
+            "goalImpact": 0.77,
+            "urgency": 0.93,
+            "energyMatch": 0.59,
+            "completionBias": 0.22,
+            "frictionPenalty": 0.38
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_9191871",
+          "title": "Study course module",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.54,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 1.93,
+            "goalImpact": 0.6,
+            "urgency": 1.0,
+            "energyMatch": 0.46,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.4
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_0260887",
+          "title": "Reply to urgent emails",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.43,
+          "deadlineHoursLeft": 174,
+          "score": {
+            "totalScore": 1.93,
+            "goalImpact": 0.77,
+            "urgency": 0.51,
+            "energyMatch": 0.6,
+            "completionBias": 0.18,
+            "frictionPenalty": 0.2
+          },
+          "reasonCodes": [
+            "GoalHigh"
+          ]
+        },
+        {
+          "taskId": "task_2300584",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.64,
+          "deadlineHoursLeft": 8,
+          "score": {
+            "totalScore": 1.71,
+            "goalImpact": 0.58,
+            "urgency": 0.99,
+            "energyMatch": 0.33,
+            "completionBias": 0.15,
+            "frictionPenalty": 0.62
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "LowEnergyMismatch"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_2238246",
+        "title": "Send invoice reminders",
+        "relatedGoalId": "goal_income",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 1,
+        "score": 2.4
+      },
+      "recentHistory": [
+        "had an unplanned family interruption",
+        "accepted two short recommendations this week",
+        "postponed one complex task yesterday",
+        "skipped one focus block yesterday",
+        "completed a workout two days ago"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 12,
+        "missedTasksLast7Days": 22,
+        "positiveFeedbackRate": 0.69,
+        "negativeFeedbackRate": 0.31,
+        "recommendationAcceptanceRate": 0.57
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_004",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-05-20T04:25:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "LateNight",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.35,
+        "stress": 0.5,
+        "focusCapacity": 0.62,
+        "sleepHoursLastNight": 6.2,
+        "sleepRecovery": 0.62,
+        "motivation": 0.58,
+        "backlogPressure": 0.88,
+        "activeContexts": [
+          "Work",
+          "Finance"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 2,
+        "commute": true,
+        "weatherImpact": 0.44,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_6405383",
+          "title": "Review sales pipeline",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.13,
+          "deadlineHoursLeft": 135,
+          "score": {
+            "totalScore": 2.28,
+            "goalImpact": 0.81,
+            "urgency": 0.52,
+            "energyMatch": 0.73,
+            "completionBias": 0.33,
+            "frictionPenalty": 0.22
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "EasyWin",
+            "BacklogPressure",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_8645590",
+          "title": "Categorize expenses",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "High",
+          "ambiguity": 0.66,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 2.0,
+            "goalImpact": 0.89,
+            "urgency": 1.0,
+            "energyMatch": 0.24,
+            "completionBias": 0.1,
+            "frictionPenalty": 0.71
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "LowEnergyMismatch",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_3268997",
+          "title": "Take notes from tutorial",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.54,
+          "deadlineHoursLeft": 17,
+          "score": {
+            "totalScore": 1.88,
+            "goalImpact": 0.54,
+            "urgency": 0.88,
+            "energyMatch": 0.53,
+            "completionBias": 0.28,
+            "frictionPenalty": 0.56
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_8645590",
+        "title": "Categorize expenses",
+        "relatedGoalId": "goal_finance",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear",
+          "LowEnergyMismatch"
+        ],
+        "deterministicRank": 2,
+        "score": 2.0
+      },
+      "recentHistory": [
+        "completed a workout two days ago",
+        "completed paperwork this morning",
+        "woke up later than planned",
+        "avoided a high-friction task last night",
+        "slept badly"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 21,
+        "missedTasksLast7Days": 12,
+        "positiveFeedbackRate": 0.5,
+        "negativeFeedbackRate": 0.27,
+        "recommendationAcceptanceRate": 0.61
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_005",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-09-02T18:50:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "Evening",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.5,
+        "stress": 0.64,
+        "focusCapacity": 0.49,
+        "sleepHoursLastNight": 5.2,
+        "sleepRecovery": 0.63,
+        "motivation": 0.57,
+        "backlogPressure": 0.7,
+        "activeContexts": [
+          "Health",
+          "Work",
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 1,
+        "commute": true,
+        "weatherImpact": 0.44,
+        "familyInterruptionsExpected": 2,
+        "locationType": "Transit"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_7833224",
+          "title": "Pay utility bills",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.46,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 2.5,
+            "goalImpact": 0.74,
+            "urgency": 0.94,
+            "energyMatch": 0.64,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.49
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_9113815",
+          "title": "Reply to urgent emails",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.51,
+          "deadlineHoursLeft": 17,
+          "score": {
+            "totalScore": 2.47,
+            "goalImpact": 0.79,
+            "urgency": 0.89,
+            "energyMatch": 0.75,
+            "completionBias": 0.41,
+            "frictionPenalty": 0.48
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_4487541",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.47,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.37,
+            "goalImpact": 0.64,
+            "urgency": 0.93,
+            "energyMatch": 0.75,
+            "completionBias": 0.39,
+            "frictionPenalty": 0.29
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_5251425",
+          "title": "Send invoice reminders",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.31,
+          "deadlineHoursLeft": 150,
+          "score": {
+            "totalScore": 2.2,
+            "goalImpact": 0.72,
+            "urgency": 0.62,
+            "energyMatch": 0.83,
+            "completionBias": 0.32,
+            "frictionPenalty": 0.47
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "EasyWin",
+            "BacklogPressure",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_9477047",
+          "title": "Take notes from tutorial",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.27,
+          "deadlineHoursLeft": 54,
+          "score": {
+            "totalScore": 2.14,
+            "goalImpact": 0.76,
+            "urgency": 0.86,
+            "energyMatch": 0.59,
+            "completionBias": 0.17,
+            "frictionPenalty": 0.67
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_1165207",
+          "title": "Cancel unused subscription",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "High",
+          "ambiguity": 0.54,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.13,
+            "goalImpact": 0.8,
+            "urgency": 1.0,
+            "energyMatch": 0.49,
+            "completionBias": 0.28,
+            "frictionPenalty": 0.8
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure",
+            "HighFriction"
+          ]
+        },
+        {
+          "taskId": "task_1590454",
+          "title": "Prepare client proposal",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "High",
+          "ambiguity": 0.67,
+          "deadlineHoursLeft": 53,
+          "score": {
+            "totalScore": 1.89,
+            "goalImpact": 0.71,
+            "urgency": 0.84,
+            "energyMatch": 0.52,
+            "completionBias": 0.12,
+            "frictionPenalty": 0.85
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure",
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_5251425",
+        "title": "Send invoice reminders",
+        "relatedGoalId": "goal_income",
+        "reasonCodes": [
+          "GoalHigh",
+          "EasyWin"
+        ],
+        "deterministicRank": 4,
+        "score": 2.2
+      },
+      "recentHistory": [
+        "slept badly",
+        "worked late yesterday",
+        "postponed one complex task yesterday",
+        "had an unplanned family interruption"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 9,
+        "missedTasksLast7Days": 19,
+        "positiveFeedbackRate": 0.44,
+        "negativeFeedbackRate": 0.4,
+        "recommendationAcceptanceRate": 0.53
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_006",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-09-17T10:25:00",
+        "dayOfWeek": "Thursday",
+        "partOfDay": "Morning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.36,
+        "stress": 0.41,
+        "focusCapacity": 0.55,
+        "sleepHoursLastNight": 6.4,
+        "sleepRecovery": 1.0,
+        "motivation": 0.57,
+        "backlogPressure": 0.48,
+        "activeContexts": [
+          "Finance"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 2,
+        "commute": false,
+        "weatherImpact": 0.16,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Outside"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_8084838",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.39,
+          "deadlineHoursLeft": 8,
+          "score": {
+            "totalScore": 2.51,
+            "goalImpact": 0.64,
+            "urgency": 1.0,
+            "energyMatch": 0.57,
+            "completionBias": 0.4,
+            "frictionPenalty": 0.29
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_7308721",
+          "title": "Send invoice reminders",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.76,
+          "deadlineHoursLeft": 36,
+          "score": {
+            "totalScore": 2.13,
+            "goalImpact": 0.88,
+            "urgency": 0.89,
+            "energyMatch": 0.41,
+            "completionBias": 0.17,
+            "frictionPenalty": 0.56
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_7720496",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.51,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 1.97,
+            "goalImpact": 0.55,
+            "urgency": 0.95,
+            "energyMatch": 0.54,
+            "completionBias": 0.22,
+            "frictionPenalty": 0.62
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_2396949",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.64,
+          "deadlineHoursLeft": 12,
+          "score": {
+            "totalScore": 1.82,
+            "goalImpact": 0.5,
+            "urgency": 0.83,
+            "energyMatch": 0.52,
+            "completionBias": 0.18,
+            "frictionPenalty": 0.44
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_3916356",
+          "title": "Pay utility bills",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.48,
+          "deadlineHoursLeft": 230,
+          "score": {
+            "totalScore": 1.51,
+            "goalImpact": 0.73,
+            "urgency": 0.31,
+            "energyMatch": 0.54,
+            "completionBias": 0.25,
+            "frictionPenalty": 0.57
+          },
+          "reasonCodes": [
+            "GoalHigh"
+          ]
+        },
+        {
+          "taskId": "task_3646191",
+          "title": "Prepare client proposal",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "High",
+          "ambiguity": 0.79,
+          "deadlineHoursLeft": 242,
+          "score": {
+            "totalScore": 0.9,
+            "goalImpact": 0.72,
+            "urgency": 0.12,
+            "energyMatch": 0.25,
+            "completionBias": 0.24,
+            "frictionPenalty": 0.93
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "LowEnergyMismatch",
+            "HighFriction"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_7308721",
+        "title": "Send invoice reminders",
+        "relatedGoalId": "goal_income",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 2,
+        "score": 2.13
+      },
+      "recentHistory": [
+        "accepted two short recommendations this week",
+        "completed paperwork this morning",
+        "followed a structured routine this morning"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 12,
+        "missedTasksLast7Days": 13,
+        "positiveFeedbackRate": 0.48,
+        "negativeFeedbackRate": 0.4,
+        "recommendationAcceptanceRate": 0.6
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_007",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-09-16T17:45:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "Afternoon",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.43,
+        "stress": 0.36,
+        "focusCapacity": 0.22,
+        "sleepHoursLastNight": 7.2,
+        "sleepRecovery": 0.69,
+        "motivation": 0.68,
+        "backlogPressure": 0.84,
+        "activeContexts": [
+          "Recovery"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 5,
+        "commute": false,
+        "weatherImpact": 0.34,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Campus"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_6944922",
+          "title": "Pay utility bills",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.45,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.72,
+            "goalImpact": 0.87,
+            "urgency": 1.0,
+            "energyMatch": 0.7,
+            "completionBias": 0.35,
+            "frictionPenalty": 0.2
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_2823343",
+          "title": "Cancel unused subscription",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.7,
+          "deadlineHoursLeft": 12,
+          "score": {
+            "totalScore": 2.38,
+            "goalImpact": 0.77,
+            "urgency": 0.99,
+            "energyMatch": 0.58,
+            "completionBias": 0.27,
+            "frictionPenalty": 0.48
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_6786816",
+          "title": "Send invoice reminders",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.55,
+          "deadlineHoursLeft": 62,
+          "score": {
+            "totalScore": 1.87,
+            "goalImpact": 0.79,
+            "urgency": 0.7,
+            "energyMatch": 0.48,
+            "completionBias": 0.3,
+            "frictionPenalty": 0.5
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_1159518",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.46,
+          "deadlineHoursLeft": 79,
+          "score": {
+            "totalScore": 1.82,
+            "goalImpact": 0.51,
+            "urgency": 0.67,
+            "energyMatch": 0.63,
+            "completionBias": 0.26,
+            "frictionPenalty": 0.53
+          },
+          "reasonCodes": [
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_9769132",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.59,
+          "deadlineHoursLeft": 166,
+          "score": {
+            "totalScore": 1.58,
+            "goalImpact": 0.56,
+            "urgency": 0.47,
+            "energyMatch": 0.65,
+            "completionBias": 0.24,
+            "frictionPenalty": 0.46
+          },
+          "reasonCodes": [
+            "BacklogPressure"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_6944922",
+        "title": "Pay utility bills",
+        "relatedGoalId": "goal_finance",
+        "reasonCodes": [
+          "GoalHigh"
+        ],
+        "deterministicRank": 1,
+        "score": 2.72
+      },
+      "recentHistory": [
+        "felt overloaded after meetings",
+        "had an unplanned family interruption",
+        "finished a small task and regained momentum",
+        "ignored one health-related suggestion yesterday",
+        "worked late yesterday"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 10,
+        "missedTasksLast7Days": 17,
+        "positiveFeedbackRate": 0.33,
+        "negativeFeedbackRate": 0.23,
+        "recommendationAcceptanceRate": 0.5
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_008",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-11-29T20:20:00",
+        "dayOfWeek": "Sunday",
+        "partOfDay": "Evening",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.51,
+        "stress": 0.67,
+        "focusCapacity": 0.3,
+        "sleepHoursLastNight": 6.2,
+        "sleepRecovery": 0.64,
+        "motivation": 0.72,
+        "backlogPressure": 0.58,
+        "activeContexts": [
+          "Admin"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.24,
+        "familyInterruptionsExpected": 2,
+        "locationType": "Coworking"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_1409375",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.19,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.7,
+            "goalImpact": 0.64,
+            "urgency": 0.97,
+            "energyMatch": 0.87,
+            "completionBias": 0.43,
+            "frictionPenalty": 0.32
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_3031438",
+          "title": "Send invoice reminders",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.41,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.66,
+            "goalImpact": 0.81,
+            "urgency": 1.0,
+            "energyMatch": 0.76,
+            "completionBias": 0.26,
+            "frictionPenalty": 0.33
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_1317622",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.51,
+          "deadlineHoursLeft": 62,
+          "score": {
+            "totalScore": 2.26,
+            "goalImpact": 0.66,
+            "urgency": 0.93,
+            "energyMatch": 0.6,
+            "completionBias": 0.33,
+            "frictionPenalty": 0.48
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_2727639",
+          "title": "Complete one exercise set",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.49,
+          "deadlineHoursLeft": 13,
+          "score": {
+            "totalScore": 2.01,
+            "goalImpact": 0.47,
+            "urgency": 0.79,
+            "energyMatch": 0.64,
+            "completionBias": 0.2,
+            "frictionPenalty": 0.35
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_3321847",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "High",
+          "ambiguity": 0.77,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 1.68,
+            "goalImpact": 0.44,
+            "urgency": 1.0,
+            "energyMatch": 0.55,
+            "completionBias": 0.11,
+            "frictionPenalty": 0.6
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_3031438",
+        "title": "Send invoice reminders",
+        "relatedGoalId": "goal_income",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.66
+      },
+      "recentHistory": [
+        "had an unplanned family interruption",
+        "woke up later than planned",
+        "slept badly",
+        "completed paperwork this morning"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 11,
+        "missedTasksLast7Days": 20,
+        "positiveFeedbackRate": 0.31,
+        "negativeFeedbackRate": 0.37,
+        "recommendationAcceptanceRate": 0.64
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_009",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-12-27T20:35:00",
+        "dayOfWeek": "Sunday",
+        "partOfDay": "Evening",
+        "isWeekend": true
+      },
+      "currentState": {
+        "energy": 0.44,
+        "stress": 0.5,
+        "focusCapacity": 0.32,
+        "sleepHoursLastNight": 7.7,
+        "sleepRecovery": 0.91,
+        "motivation": 0.39,
+        "backlogPressure": 0.75,
+        "activeContexts": [
+          "Recovery"
+        ]
+      },
+      "environment": {
+        "workday": false,
+        "meetingsNext2Hours": 0,
+        "commute": false,
+        "weatherImpact": 0.2,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Outside"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_4403081",
+          "title": "Update savings tracker",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.43,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.7,
+            "goalImpact": 0.96,
+            "urgency": 0.93,
+            "energyMatch": 0.58,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.26
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_9495849",
+          "title": "Review monthly budget",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.32,
+          "deadlineHoursLeft": 142,
+          "score": {
+            "totalScore": 2.2,
+            "goalImpact": 0.76,
+            "urgency": 0.45,
+            "energyMatch": 0.74,
+            "completionBias": 0.45,
+            "frictionPenalty": 0.21
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "EasyWin",
+            "BacklogPressure",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_1346313",
+          "title": "Review monthly budget",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.34,
+          "deadlineHoursLeft": 223,
+          "score": {
+            "totalScore": 1.51,
+            "goalImpact": 0.76,
+            "urgency": 0.3,
+            "energyMatch": 0.35,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.26
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "BacklogPressure"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_9495849",
+        "title": "Review monthly budget",
+        "relatedGoalId": "goal_finance",
+        "reasonCodes": [
+          "GoalHigh",
+          "EasyWin"
+        ],
+        "deterministicRank": 2,
+        "score": 2.2
+      },
+      "recentHistory": [
+        "followed a structured routine this morning",
+        "completed a workout two days ago",
+        "accepted two short recommendations this week",
+        "ignored one health-related suggestion yesterday",
+        "completed paperwork this morning"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 8,
+        "missedTasksLast7Days": 17,
+        "positiveFeedbackRate": 0.57,
+        "negativeFeedbackRate": 0.31,
+        "recommendationAcceptanceRate": 0.59
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_010",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-10-21T01:15:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "LateNight",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.44,
+        "stress": 0.6,
+        "focusCapacity": 0.41,
+        "sleepHoursLastNight": 6.3,
+        "sleepRecovery": 0.49,
+        "motivation": 0.66,
+        "backlogPressure": 0.63,
+        "activeContexts": [
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 3,
+        "commute": false,
+        "weatherImpact": 0.29,
+        "familyInterruptionsExpected": 0,
+        "locationType": "Transit"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_0730431",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.49,
+          "deadlineHoursLeft": 25,
+          "score": {
+            "totalScore": 2.1,
+            "goalImpact": 0.64,
+            "urgency": 0.86,
+            "energyMatch": 0.51,
+            "completionBias": 0.15,
+            "frictionPenalty": 0.47
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_3876580",
+          "title": "Practice interview questions",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.42,
+          "deadlineHoursLeft": 7,
+          "score": {
+            "totalScore": 2.04,
+            "goalImpact": 0.51,
+            "urgency": 1.0,
+            "energyMatch": 0.56,
+            "completionBias": 0.21,
+            "frictionPenalty": 0.41
+          },
+          "reasonCodes": [
+            "DeadlineNear"
+          ]
+        },
+        {
+          "taskId": "task_5626217",
+          "title": "Cancel unused subscription",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.55,
+          "deadlineHoursLeft": 153,
+          "score": {
+            "totalScore": 2.03,
+            "goalImpact": 0.89,
+            "urgency": 0.57,
+            "energyMatch": 0.64,
+            "completionBias": 0.26,
+            "frictionPenalty": 0.41
+          },
+          "reasonCodes": [
+            "GoalHigh"
+          ]
+        },
+        {
+          "taskId": "task_5950475",
+          "title": "Pay utility bills",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.09,
+          "deadlineHoursLeft": 279,
+          "score": {
+            "totalScore": 2.01,
+            "goalImpact": 0.86,
+            "urgency": 0.25,
+            "energyMatch": 0.7,
+            "completionBias": 0.36,
+            "frictionPenalty": 0.2
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "EasyWin",
+            "ContextFit"
+          ]
+        },
+        {
+          "taskId": "task_8341114",
+          "title": "Follow up with lead",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "High",
+          "ambiguity": 0.45,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 1.77,
+            "goalImpact": 0.71,
+            "urgency": 0.97,
+            "energyMatch": 0.31,
+            "completionBias": 0.22,
+            "frictionPenalty": 0.62
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "LowEnergyMismatch"
+          ]
+        },
+        {
+          "taskId": "task_8308055",
+          "title": "Prepare client proposal",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "High",
+          "ambiguity": 0.29,
+          "deadlineHoursLeft": 296,
+          "score": {
+            "totalScore": 1.37,
+            "goalImpact": 0.86,
+            "urgency": 0.0,
+            "energyMatch": 0.72,
+            "completionBias": 0.0,
+            "frictionPenalty": 0.69
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "LowEnergyMismatch",
+            "HighFriction",
+            "ContextFit"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_3876580",
+        "title": "Practice interview questions",
+        "relatedGoalId": "goal_learning",
+        "reasonCodes": [
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 2.04
+      },
+      "recentHistory": [
+        "caught up on small admin items",
+        "missed an evening routine twice this week",
+        "finished a small task and regained momentum",
+        "postponed one complex task yesterday",
+        "avoided a high-friction task last night"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 20,
+        "missedTasksLast7Days": 14,
+        "positiveFeedbackRate": 0.74,
+        "negativeFeedbackRate": 0.33,
+        "recommendationAcceptanceRate": 0.43
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_011",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-01-30T09:50:00",
+        "dayOfWeek": "Friday",
+        "partOfDay": "Morning",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.62,
+        "stress": 0.38,
+        "focusCapacity": 0.44,
+        "sleepHoursLastNight": 6.6,
+        "sleepRecovery": 1.0,
+        "motivation": 0.56,
+        "backlogPressure": 0.85,
+        "activeContexts": [
+          "Health"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 2,
+        "commute": true,
+        "weatherImpact": 0.28,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Transit"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_9832830",
+          "title": "Cancel unused subscription",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.69,
+          "deadlineHoursLeft": 22,
+          "score": {
+            "totalScore": 2.67,
+            "goalImpact": 0.9,
+            "urgency": 0.93,
+            "energyMatch": 0.74,
+            "completionBias": 0.31,
+            "frictionPenalty": 0.37
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_1214737",
+          "title": "Categorize expenses",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.29,
+          "deadlineHoursLeft": 3,
+          "score": {
+            "totalScore": 2.52,
+            "goalImpact": 0.8,
+            "urgency": 0.93,
+            "energyMatch": 0.79,
+            "completionBias": 0.32,
+            "frictionPenalty": 0.14
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "EasyWin",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_7817103",
+          "title": "Reply to urgent emails",
+          "relatedGoalId": "goal_income",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.41,
+          "deadlineHoursLeft": 2,
+          "score": {
+            "totalScore": 2.51,
+            "goalImpact": 0.94,
+            "urgency": 1.0,
+            "energyMatch": 0.65,
+            "completionBias": 0.32,
+            "frictionPenalty": 0.52
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_0752695",
+          "title": "Categorize expenses",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.8,
+          "deadlineHoursLeft": 62,
+          "score": {
+            "totalScore": 2.48,
+            "goalImpact": 0.88,
+            "urgency": 0.85,
+            "energyMatch": 0.67,
+            "completionBias": 0.34,
+            "frictionPenalty": 0.65
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        },
+        {
+          "taskId": "task_7951834",
+          "title": "Cancel unused subscription",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.53,
+          "deadlineHoursLeft": 4,
+          "score": {
+            "totalScore": 2.34,
+            "goalImpact": 0.76,
+            "urgency": 0.86,
+            "energyMatch": 0.72,
+            "completionBias": 0.15,
+            "frictionPenalty": 0.52
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "BacklogPressure"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_1214737",
+        "title": "Categorize expenses",
+        "relatedGoalId": "goal_finance",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear",
+          "EasyWin"
+        ],
+        "deterministicRank": 2,
+        "score": 2.52
+      },
+      "recentHistory": [
+        "caught up on small admin items",
+        "slept badly",
+        "postponed one complex task yesterday",
+        "finished a small task and regained momentum",
+        "had an unplanned family interruption"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 9,
+        "missedTasksLast7Days": 18,
+        "positiveFeedbackRate": 0.53,
+        "negativeFeedbackRate": 0.37,
+        "recommendationAcceptanceRate": 0.54
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    },
+    {
+      "requestId": "sim_req_000275_012",
+      "mode": "DecideNextAction",
+      "persona": {
+        "personaId": "persona_000275",
+        "archetype": "FreelancerInChaos",
+        "age": 52,
+        "gender": "Male",
+        "occupation": "Content Creator",
+        "traits": {
+          "discipline": 0.38,
+          "anxiety": 0.54,
+          "conscientiousness": 0.47,
+          "impulsivity": 0.7,
+          "socialNeed": 0.48
+        },
+        "behaviorModel": {
+          "deadlineSensitivity": 0.67,
+          "sleepDebtImpact": 0.7,
+          "prefersShortTasksWhenStressed": true,
+          "avoidsAmbiguousTasks": false
+        },
+        "goals": [
+          {
+            "goalId": "goal_income",
+            "title": "Increase income",
+            "importance": 0.84,
+            "horizon": "Week",
+            "progress": 0.35
+          },
+          {
+            "goalId": "goal_finance",
+            "title": "Improve financial stability",
+            "importance": 0.8,
+            "horizon": "Month",
+            "progress": 0.11
+          },
+          {
+            "goalId": "goal_learning",
+            "title": "Learn a new skill",
+            "importance": 0.57,
+            "horizon": "Month",
+            "progress": 0.46
+          }
+        ]
+      },
+      "timeContext": {
+        "timezone": "Asia/Tokyo",
+        "locale": "en-GB",
+        "localDateTime": "2026-12-09T03:45:00",
+        "dayOfWeek": "Wednesday",
+        "partOfDay": "LateNight",
+        "isWeekend": false
+      },
+      "currentState": {
+        "energy": 0.34,
+        "stress": 0.57,
+        "focusCapacity": 0.32,
+        "sleepHoursLastNight": 7.7,
+        "sleepRecovery": 0.84,
+        "motivation": 0.53,
+        "backlogPressure": 0.53,
+        "activeContexts": [
+          "Finance",
+          "Work",
+          "Learning"
+        ]
+      },
+      "environment": {
+        "workday": true,
+        "meetingsNext2Hours": 5,
+        "commute": false,
+        "weatherImpact": 0.26,
+        "familyInterruptionsExpected": 1,
+        "locationType": "Coworking"
+      },
+      "openTasks": [
+        {
+          "taskId": "task_6436633",
+          "title": "Read technical chapter",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Low",
+          "ambiguity": 0.31,
+          "deadlineHoursLeft": 8,
+          "score": {
+            "totalScore": 2.31,
+            "goalImpact": 0.63,
+            "urgency": 1.0,
+            "energyMatch": 0.51,
+            "completionBias": 0.45,
+            "frictionPenalty": 0.29
+          },
+          "reasonCodes": [
+            "DeadlineNear",
+            "EasyWin"
+          ]
+        },
+        {
+          "taskId": "task_1623962",
+          "title": "Review monthly budget",
+          "relatedGoalId": "goal_finance",
+          "estimatedEffort": "High",
+          "ambiguity": 0.64,
+          "deadlineHoursLeft": 111,
+          "score": {
+            "totalScore": 1.77,
+            "goalImpact": 0.73,
+            "urgency": 0.73,
+            "energyMatch": 0.34,
+            "completionBias": 0.25,
+            "frictionPenalty": 0.63
+          },
+          "reasonCodes": [
+            "GoalHigh",
+            "DeadlineNear",
+            "LowEnergyMismatch"
+          ]
+        },
+        {
+          "taskId": "task_2292081",
+          "title": "Study course module",
+          "relatedGoalId": "goal_learning",
+          "estimatedEffort": "Medium",
+          "ambiguity": 0.32,
+          "deadlineHoursLeft": 174,
+          "score": {
+            "totalScore": 1.51,
+            "goalImpact": 0.5,
+            "urgency": 0.54,
+            "energyMatch": 0.59,
+            "completionBias": 0.2,
+            "frictionPenalty": 0.33
+          },
+          "reasonCodes": [
+            "ContextFit"
+          ]
+        }
+      ],
+      "lifeOsRecommendation": {
+        "taskId": "task_1623962",
+        "title": "Review monthly budget",
+        "relatedGoalId": "goal_finance",
+        "reasonCodes": [
+          "GoalHigh",
+          "DeadlineNear"
+        ],
+        "deterministicRank": 2,
+        "score": 1.77
+      },
+      "recentHistory": [
+        "ignored one health-related suggestion yesterday",
+        "followed a structured routine this morning",
+        "woke up later than planned",
+        "finished a small task and regained momentum",
+        "completed a workout two days ago"
+      ],
+      "recentMetrics": {
+        "completedTasksLast7Days": 20,
+        "missedTasksLast7Days": 19,
+        "positiveFeedbackRate": 0.57,
+        "negativeFeedbackRate": 0.24,
+        "recommendationAcceptanceRate": 0.34
+      },
+      "instructions": {
+        "returnJsonOnly": true,
+        "maxActions": 3,
+        "doNotInventUnavailableFacts": true,
+        "preferHumanLikelyBehavior": true,
+        "responseLanguage": "en-US"
+      }
+    }
+  ]
+}

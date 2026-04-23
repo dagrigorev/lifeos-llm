@@ -1,0 +1,9 @@
+python run_lifeos_pipeline.py \
+  --dataset_path ./lifeos_train.jsonl \
+  --base_model unsloth/Qwen2.5-1.5B-bnb-4bit \
+  --gpu_backend cuda \
+  --quant_type q4_K_M \
+  --max_steps 300 \
+  --learning_rate 2e-4 \
+  --batch_size 4 \
+  --test_after

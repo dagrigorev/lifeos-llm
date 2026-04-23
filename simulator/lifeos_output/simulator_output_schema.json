@@ -1,0 +1,134 @@
+{
+  "type": "object",
+  "properties": {
+    "selectedAction": {
+      "type": "object",
+      "properties": {
+        "actionType": {
+          "type": "string",
+          "enum": [
+            "ExecuteTask",
+            "DelayTask",
+            "TakeBreak",
+            "ContextSwitch",
+            "IgnoreRecommendation",
+            "Sleep",
+            "Exercise",
+            "AdministrativeCleanup"
+          ]
+        },
+        "taskId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "durationMinutes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 240
+        },
+        "probability": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "rationale": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "actionType",
+        "taskId",
+        "durationMinutes",
+        "probability",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "alternativeActions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "actionType": {
+            "type": "string",
+            "enum": [
+              "ExecuteTask",
+              "DelayTask",
+              "TakeBreak",
+              "ContextSwitch",
+              "IgnoreRecommendation",
+              "Sleep",
+              "Exercise",
+              "AdministrativeCleanup"
+            ]
+          },
+          "taskId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "durationMinutes": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 240
+          },
+          "probability": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "rationale": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "actionType",
+          "taskId",
+          "durationMinutes",
+          "probability",
+          "rationale"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "simulatedFeedback": {
+      "type": "object",
+      "properties": {
+        "wouldAcceptLifeOsRecommendation": {
+          "type": "boolean"
+        },
+        "expectedSatisfaction": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "expectedDifficulty": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "comment": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "wouldAcceptLifeOsRecommendation",
+        "expectedSatisfaction",
+        "expectedDifficulty",
+        "comment"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "selectedAction",
+    "alternativeActions",
+    "simulatedFeedback"
+  ],
+  "additionalProperties": false
+}

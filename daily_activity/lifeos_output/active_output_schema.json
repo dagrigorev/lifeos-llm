@@ -1,0 +1,53 @@
+{
+  "type": "object",
+  "properties": {
+    "event": {
+      "type": "object",
+      "properties": {
+        "eventId": {
+          "type": "string"
+        },
+        "userId": {
+          "type": "string"
+        },
+        "deviceId": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "eventType": {
+          "type": "string"
+        },
+        "occurredAtLocal": {
+          "type": "string"
+        },
+        "timezone": {
+          "type": "string"
+        },
+        "location": {
+          "type": "object"
+        },
+        "payload": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "eventId",
+        "userId",
+        "deviceId",
+        "source",
+        "eventType",
+        "occurredAtLocal",
+        "timezone",
+        "location",
+        "payload"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "event"
+  ],
+  "additionalProperties": false
+}

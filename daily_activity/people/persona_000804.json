@@ -1,0 +1,5217 @@
+{
+  "datasetName": "lifeos_telemetry_people_1000",
+  "version": "1.0.0",
+  "personId": "persona_000804",
+  "eventCount": 31,
+  "recordCount": 26,
+  "persona": {
+    "personId": "persona_000804",
+    "fullName": "Анастасия Белова",
+    "firstName": "Анастасия",
+    "lastName": "Белова",
+    "gender": "Female",
+    "birthDate": "2001-03-04",
+    "age": 23,
+    "relationshipStatus": "Married",
+    "childrenCount": 2,
+    "occupation": "Teacher",
+    "industry": "Education",
+    "employer": "АО «Орбита»",
+    "workModel": "Office",
+    "educationLevel": "Specialist",
+    "netMonthlyIncomeRub": 104657,
+    "city": "Москва",
+    "country": "Russia",
+    "timezone": "Europe/Moscow",
+    "homeArea": "Сокол, Москва",
+    "workArea": "Сокол, Москва",
+    "archetype": "YoungParent",
+    "traits": {
+      "discipline": 0.44,
+      "anxiety": 0.71,
+      "conscientiousness": 0.41,
+      "impulsivity": 0.57,
+      "socialNeed": 0.5
+    },
+    "behaviorModel": {
+      "deadlineSensitivity": 0.43,
+      "sleepDebtImpact": 0.39,
+      "prefersShortTasksWhenStressed": true,
+      "avoidsAmbiguousTasks": false
+    },
+    "goals": [
+      {
+        "goalId": "goal_finance",
+        "title": "Stay within monthly budget",
+        "importance": 0.59,
+        "horizon": "Week",
+        "progress": 0.65
+      },
+      {
+        "goalId": "goal_stability",
+        "title": "Reduce daily chaos",
+        "importance": 0.49,
+        "horizon": "Month",
+        "progress": 0.51
+      }
+    ],
+    "devices": [
+      {
+        "deviceId": "phone_main",
+        "deviceType": "Phone",
+        "os": "Android",
+        "isActive": true
+      },
+      {
+        "deviceId": "laptop_work",
+        "deviceType": "Laptop",
+        "os": "Windows",
+        "isActive": true
+      },
+      {
+        "deviceId": "watch_main",
+        "deviceType": "Wearable",
+        "os": "WearOS",
+        "isActive": true
+      }
+    ]
+  },
+  "scenario": {
+    "scenarioDate": "2024-10-19",
+    "storyStyle": "device_telemetry_day",
+    "country": "Russia",
+    "currency": "RUB"
+  },
+  "events": [
+    {
+      "eventId": "evt_000001",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.screen",
+      "eventType": "screen_unlock",
+      "occurredAtUtc": "2024-10-19T03:55:00Z",
+      "occurredAtLocal": "2024-10-19T06:55:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_kitchen"
+      },
+      "payload": {}
+    },
+    {
+      "eventId": "evt_000002",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.notes",
+      "eventType": "note_opened",
+      "occurredAtUtc": "2024-10-19T03:56:00Z",
+      "occurredAtLocal": "2024-10-19T06:56:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_kitchen"
+      },
+      "payload": {
+        "noteTitle": "Сегодня",
+        "folder": "PersonalPlanning"
+      }
+    },
+    {
+      "eventId": "evt_000003",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.notes",
+      "eventType": "note_edited",
+      "occurredAtUtc": "2024-10-19T03:57:00Z",
+      "occurredAtLocal": "2024-10-19T06:57:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_kitchen"
+      },
+      "payload": {
+        "noteTitle": "Today",
+        "charsAdded": 0,
+        "containsMoneyAmounts": false,
+        "containsTomorrowPlan": false,
+        "action": "view_only"
+      }
+    },
+    {
+      "eventId": "evt_000004",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.messenger",
+      "eventType": "message_received",
+      "occurredAtUtc": "2024-10-19T03:59:00Z",
+      "occurredAtLocal": "2024-10-19T06:59:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_kitchen"
+      },
+      "payload": {
+        "channel": "Telegram",
+        "senderRole": "Family",
+        "messageCategory": "Personal",
+        "containsMeetingInfo": false,
+        "containsLocation": false,
+        "summary": "Доброе утро"
+      }
+    },
+    {
+      "eventId": "evt_000005",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.screen",
+      "eventType": "screen_lock",
+      "occurredAtUtc": "2024-10-19T04:01:00Z",
+      "occurredAtLocal": "2024-10-19T07:01:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_kitchen"
+      },
+      "payload": {}
+    },
+    {
+      "eventId": "evt_000006",
+      "userId": "persona_000804",
+      "deviceId": "watch_main",
+      "source": "wearable.heart_rate",
+      "eventType": "heart_rate_window",
+      "occurredAtUtc": "2024-10-19T04:15:00Z",
+      "occurredAtLocal": "2024-10-19T07:15:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_apartment"
+      },
+      "payload": {
+        "avgHeartRate": 67,
+        "maxHeartRate": 91,
+        "windowMinutes": 10
+      }
+    },
+    {
+      "eventId": "evt_000007",
+      "userId": "persona_000804",
+      "deviceId": "laptop_work",
+      "source": "desktop.activity",
+      "eventType": "app_focus_changed",
+      "occurredAtUtc": "2024-10-19T05:35:00Z",
+      "occurredAtLocal": "2024-10-19T08:35:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "fromApp": "Browser",
+        "toApp": "Word"
+      }
+    },
+    {
+      "eventId": "evt_000008",
+      "userId": "persona_000804",
+      "deviceId": "laptop_work",
+      "source": "desktop.activity",
+      "eventType": "app_focus_changed",
+      "occurredAtUtc": "2024-10-19T05:37:00Z",
+      "occurredAtLocal": "2024-10-19T08:37:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "fromApp": "Word",
+        "toApp": "Word"
+      }
+    },
+    {
+      "eventId": "evt_000009",
+      "userId": "persona_000804",
+      "deviceId": "laptop_work",
+      "source": "desktop.files",
+      "eventType": "document_edit_session",
+      "occurredAtUtc": "2024-10-19T05:45:00Z",
+      "occurredAtLocal": "2024-10-19T08:45:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "app": "Word",
+        "documentName": "Q3_report_v4.pptx",
+        "sessionDurationMinutes": 55,
+        "keyboardActivityLevel": 0.54,
+        "windowFocusRatio": 0.95
+      }
+    },
+    {
+      "eventId": "evt_000010",
+      "userId": "persona_000804",
+      "deviceId": "laptop_work",
+      "source": "desktop.activity",
+      "eventType": "app_focus_changed",
+      "occurredAtUtc": "2024-10-19T06:01:00Z",
+      "occurredAtLocal": "2024-10-19T09:01:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "fromApp": "Word",
+        "toApp": "Teams"
+      }
+    },
+    {
+      "eventId": "evt_000011",
+      "userId": "persona_000804",
+      "deviceId": "laptop_work",
+      "source": "desktop.files",
+      "eventType": "file_exported",
+      "occurredAtUtc": "2024-10-19T06:22:00Z",
+      "occurredAtLocal": "2024-10-19T09:22:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "app": "Word",
+        "documentName": "Q3_report_v4.pptx",
+        "exportFormat": "pdf"
+      }
+    },
+    {
+      "eventId": "evt_000012",
+      "userId": "persona_000804",
+      "deviceId": "laptop_work",
+      "source": "desktop.activity",
+      "eventType": "app_focus_changed",
+      "occurredAtUtc": "2024-10-19T09:29:00Z",
+      "occurredAtLocal": "2024-10-19T12:29:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "fromApp": "Browser",
+        "toApp": "Browser"
+      }
+    },
+    {
+      "eventId": "evt_000013",
+      "userId": "persona_000804",
+      "deviceId": "laptop_work",
+      "source": "desktop.files",
+      "eventType": "document_edit_session",
+      "occurredAtUtc": "2024-10-19T09:31:00Z",
+      "occurredAtLocal": "2024-10-19T12:31:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "app": "Browser",
+        "documentName": "finance_model.xlsx",
+        "sessionDurationMinutes": 61,
+        "keyboardActivityLevel": 0.7,
+        "windowFocusRatio": 0.7
+      }
+    },
+    {
+      "eventId": "evt_000014",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.screen",
+      "eventType": "screen_unlock",
+      "occurredAtUtc": "2024-10-19T11:13:00Z",
+      "occurredAtLocal": "2024-10-19T14:13:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "coffee_shop"
+      },
+      "payload": {}
+    },
+    {
+      "eventId": "evt_000015",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.wallet",
+      "eventType": "merchant_payment",
+      "occurredAtUtc": "2024-10-19T11:14:00Z",
+      "occurredAtLocal": "2024-10-19T14:14:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "coffee_shop"
+      },
+      "payload": {
+        "merchant": "Surf Coffee",
+        "amount": 433,
+        "currency": "RUB",
+        "category": "food_and_drink",
+        "paymentMethod": "Card"
+      }
+    },
+    {
+      "eventId": "evt_000016",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "bank.push",
+      "eventType": "merchant_payment",
+      "occurredAtUtc": "2024-10-19T11:15:00Z",
+      "occurredAtLocal": "2024-10-19T14:15:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "coffee_shop"
+      },
+      "payload": {
+        "merchant": "Surf Coffee",
+        "amount": 433,
+        "currency": "RUB",
+        "category": "food_and_drink",
+        "paymentMethod": "Card"
+      }
+    },
+    {
+      "eventId": "evt_000017",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.screen",
+      "eventType": "screen_lock",
+      "occurredAtUtc": "2024-10-19T11:17:00Z",
+      "occurredAtLocal": "2024-10-19T14:17:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "coffee_shop"
+      },
+      "payload": {}
+    },
+    {
+      "eventId": "evt_000018",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.screen",
+      "eventType": "screen_unlock",
+      "occurredAtUtc": "2024-10-19T12:03:00Z",
+      "occurredAtLocal": "2024-10-19T15:03:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {}
+    },
+    {
+      "eventId": "evt_000019",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.calls",
+      "eventType": "call_started",
+      "occurredAtUtc": "2024-10-19T12:04:00Z",
+      "occurredAtLocal": "2024-10-19T15:04:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "contactRole": "ServiceCenter",
+        "channel": "Phone"
+      }
+    },
+    {
+      "eventId": "evt_000021",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.screen",
+      "eventType": "screen_lock",
+      "occurredAtUtc": "2024-10-19T12:06:00Z",
+      "occurredAtLocal": "2024-10-19T15:06:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {}
+    },
+    {
+      "eventId": "evt_000020",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.calls",
+      "eventType": "call_ended",
+      "occurredAtUtc": "2024-10-19T12:11:00Z",
+      "occurredAtLocal": "2024-10-19T15:11:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "durationMinutes": 7,
+        "outcome": "RequestedInfo"
+      }
+    },
+    {
+      "eventId": "evt_000022",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.gps",
+      "eventType": "gps_departure",
+      "occurredAtUtc": "2024-10-19T13:16:00Z",
+      "occurredAtLocal": "2024-10-19T16:16:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_desk"
+      },
+      "payload": {
+        "destinationLabel": "restaurant"
+      }
+    },
+    {
+      "eventId": "evt_000023",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.gps",
+      "eventType": "gps_arrival",
+      "occurredAtUtc": "2024-10-19T13:34:00Z",
+      "occurredAtLocal": "2024-10-19T16:34:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "restaurant"
+      },
+      "payload": {
+        "placeLabel": "restaurant",
+        "transportMode": "Metro"
+      }
+    },
+    {
+      "eventId": "evt_000024",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.gps",
+      "eventType": "gps_arrival",
+      "occurredAtUtc": "2024-10-19T16:24:00Z",
+      "occurredAtLocal": "2024-10-19T19:24:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_apartment"
+      },
+      "payload": {
+        "placeLabel": "home_apartment",
+        "transportMode": "Taxi"
+      }
+    },
+    {
+      "eventId": "evt_000025",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.wallet",
+      "eventType": "merchant_payment",
+      "occurredAtUtc": "2024-10-19T16:40:00Z",
+      "occurredAtLocal": "2024-10-19T19:40:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_apartment"
+      },
+      "payload": {
+        "merchant": "Самокат",
+        "amount": 528,
+        "currency": "RUB",
+        "category": "delivery",
+        "paymentMethod": "Card"
+      }
+    },
+    {
+      "eventId": "evt_000026",
+      "userId": "persona_000804",
+      "deviceId": "watch_main",
+      "source": "wearable.heart_rate",
+      "eventType": "heart_rate_window",
+      "occurredAtUtc": "2024-10-19T16:52:00Z",
+      "occurredAtLocal": "2024-10-19T19:52:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_apartment"
+      },
+      "payload": {
+        "avgHeartRate": 73,
+        "maxHeartRate": 84,
+        "windowMinutes": 10
+      }
+    },
+    {
+      "eventId": "evt_000027",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.screen",
+      "eventType": "screen_unlock",
+      "occurredAtUtc": "2024-10-19T18:01:00Z",
+      "occurredAtLocal": "2024-10-19T21:01:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_apartment"
+      },
+      "payload": {}
+    },
+    {
+      "eventId": "evt_000028",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.notes",
+      "eventType": "note_opened",
+      "occurredAtUtc": "2024-10-19T18:02:00Z",
+      "occurredAtLocal": "2024-10-19T21:02:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_apartment"
+      },
+      "payload": {
+        "noteTitle": "Итоги дня",
+        "folder": "PersonalPlanning"
+      }
+    },
+    {
+      "eventId": "evt_000029",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.notes",
+      "eventType": "note_edited",
+      "occurredAtUtc": "2024-10-19T18:05:00Z",
+      "occurredAtLocal": "2024-10-19T21:05:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_apartment"
+      },
+      "payload": {
+        "noteTitle": "Итоги дня",
+        "charsAdded": 257,
+        "containsMoneyAmounts": true,
+        "containsTomorrowPlan": true
+      }
+    },
+    {
+      "eventId": "evt_000030",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.calendar",
+      "eventType": "calendar_event_created",
+      "occurredAtUtc": "2024-10-19T18:07:00Z",
+      "occurredAtLocal": "2024-10-19T21:07:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_apartment"
+      },
+      "payload": {
+        "eventCategory": "TomorrowPlan",
+        "scheduledInMinutes": 644
+      }
+    },
+    {
+      "eventId": "evt_000031",
+      "userId": "persona_000804",
+      "deviceId": "phone_main",
+      "source": "phone.screen",
+      "eventType": "screen_lock",
+      "occurredAtUtc": "2024-10-19T18:09:00Z",
+      "occurredAtLocal": "2024-10-19T21:09:00",
+      "timezone": "Europe/Moscow",
+      "location": {
+        "placeLabel": "home_apartment"
+      },
+      "payload": {}
+    }
+  ],
+  "records": [
+    {
+      "requestId": "telemetry_req_persona_000804_005",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T07:15:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "EarlyMorning",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_apartment",
+          "energy": 0.81,
+          "stress": 0.32,
+          "focusCapacity": 0.76,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Clear",
+          "transportModeExpected": "Walk"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000001",
+          "episodeType": "MorningPlanning",
+          "humanAction": {
+            "actionType": "ReviewPlan",
+            "title": "Review notes and upcoming day",
+            "startedAtLocal": "2024-10-19T07:01:00"
+          },
+          "semanticFacts": [
+            "User wakes up and checks phone",
+            "Planning note is available",
+            "The device can see screen and notes activity"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000001",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T06:55:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000002",
+            "source": "phone.notes",
+            "eventType": "note_opened",
+            "occurredAtLocal": "2024-10-19T06:56:00",
+            "payload": {
+              "noteTitle": "Сегодня",
+              "folder": "PersonalPlanning"
+            }
+          },
+          {
+            "eventId": "evt_000003",
+            "source": "phone.notes",
+            "eventType": "note_edited",
+            "occurredAtLocal": "2024-10-19T06:57:00",
+            "payload": {
+              "noteTitle": "Today",
+              "charsAdded": 0,
+              "containsMoneyAmounts": false,
+              "containsTomorrowPlan": false,
+              "action": "view_only"
+            }
+          },
+          {
+            "eventId": "evt_000004",
+            "source": "phone.messenger",
+            "eventType": "message_received",
+            "occurredAtLocal": "2024-10-19T06:59:00",
+            "payload": {
+              "channel": "Telegram",
+              "senderRole": "Family",
+              "messageCategory": "Personal",
+              "containsMeetingInfo": false,
+              "containsLocation": false,
+              "summary": "Доброе утро"
+            }
+          },
+          {
+            "eventId": "evt_000005",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T07:01:00",
+            "payload": {}
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000006",
+          "userId": "persona_000804",
+          "deviceId": "watch_main",
+          "source": "wearable.heart_rate",
+          "eventType": "heart_rate_window",
+          "occurredAtUtc": "2024-10-19T04:15:00Z",
+          "occurredAtLocal": "2024-10-19T07:15:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_apartment"
+          },
+          "payload": {
+            "avgHeartRate": 67,
+            "maxHeartRate": 91,
+            "windowMinutes": 10
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_006",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T08:35:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "EarlyMorning",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.81,
+          "stress": 0.36,
+          "focusCapacity": 0.86,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Cloudy",
+          "transportModeExpected": "Walk"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000002",
+          "episodeType": "MorningWorkBlock",
+          "humanAction": {
+            "actionType": "DoMorningWork",
+            "title": "Start focused work block or preparation",
+            "startedAtLocal": "2024-10-19T07:15:00"
+          },
+          "semanticFacts": [
+            "Laptop becomes active",
+            "The user is working or preparing materials",
+            "Desktop activity and files can observe the session"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000001",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T06:55:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000002",
+            "source": "phone.notes",
+            "eventType": "note_opened",
+            "occurredAtLocal": "2024-10-19T06:56:00",
+            "payload": {
+              "noteTitle": "Сегодня",
+              "folder": "PersonalPlanning"
+            }
+          },
+          {
+            "eventId": "evt_000003",
+            "source": "phone.notes",
+            "eventType": "note_edited",
+            "occurredAtLocal": "2024-10-19T06:57:00",
+            "payload": {
+              "noteTitle": "Today",
+              "charsAdded": 0,
+              "containsMoneyAmounts": false,
+              "containsTomorrowPlan": false,
+              "action": "view_only"
+            }
+          },
+          {
+            "eventId": "evt_000004",
+            "source": "phone.messenger",
+            "eventType": "message_received",
+            "occurredAtLocal": "2024-10-19T06:59:00",
+            "payload": {
+              "channel": "Telegram",
+              "senderRole": "Family",
+              "messageCategory": "Personal",
+              "containsMeetingInfo": false,
+              "containsLocation": false,
+              "summary": "Доброе утро"
+            }
+          },
+          {
+            "eventId": "evt_000005",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T07:01:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000006",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T07:15:00",
+            "payload": {
+              "avgHeartRate": 67,
+              "maxHeartRate": 91,
+              "windowMinutes": 10
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000007",
+          "userId": "persona_000804",
+          "deviceId": "laptop_work",
+          "source": "desktop.activity",
+          "eventType": "app_focus_changed",
+          "occurredAtUtc": "2024-10-19T05:35:00Z",
+          "occurredAtLocal": "2024-10-19T08:35:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "fromApp": "Browser",
+            "toApp": "Word"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_007",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T08:37:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "EarlyMorning",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.81,
+          "stress": 0.36,
+          "focusCapacity": 0.86,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Clear",
+          "transportModeExpected": "Taxi"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000002",
+          "episodeType": "MorningWorkBlock",
+          "humanAction": {
+            "actionType": "DoMorningWork",
+            "title": "Start focused work block or preparation",
+            "startedAtLocal": "2024-10-19T08:35:00"
+          },
+          "semanticFacts": [
+            "Laptop becomes active",
+            "The user is working or preparing materials",
+            "Desktop activity and files can observe the session"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000002",
+            "source": "phone.notes",
+            "eventType": "note_opened",
+            "occurredAtLocal": "2024-10-19T06:56:00",
+            "payload": {
+              "noteTitle": "Сегодня",
+              "folder": "PersonalPlanning"
+            }
+          },
+          {
+            "eventId": "evt_000003",
+            "source": "phone.notes",
+            "eventType": "note_edited",
+            "occurredAtLocal": "2024-10-19T06:57:00",
+            "payload": {
+              "noteTitle": "Today",
+              "charsAdded": 0,
+              "containsMoneyAmounts": false,
+              "containsTomorrowPlan": false,
+              "action": "view_only"
+            }
+          },
+          {
+            "eventId": "evt_000004",
+            "source": "phone.messenger",
+            "eventType": "message_received",
+            "occurredAtLocal": "2024-10-19T06:59:00",
+            "payload": {
+              "channel": "Telegram",
+              "senderRole": "Family",
+              "messageCategory": "Personal",
+              "containsMeetingInfo": false,
+              "containsLocation": false,
+              "summary": "Доброе утро"
+            }
+          },
+          {
+            "eventId": "evt_000005",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T07:01:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000006",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T07:15:00",
+            "payload": {
+              "avgHeartRate": 67,
+              "maxHeartRate": 91,
+              "windowMinutes": 10
+            }
+          },
+          {
+            "eventId": "evt_000007",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:35:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Word"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000008",
+          "userId": "persona_000804",
+          "deviceId": "laptop_work",
+          "source": "desktop.activity",
+          "eventType": "app_focus_changed",
+          "occurredAtUtc": "2024-10-19T05:37:00Z",
+          "occurredAtLocal": "2024-10-19T08:37:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "fromApp": "Word",
+            "toApp": "Word"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_008",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T08:45:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "EarlyMorning",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.81,
+          "stress": 0.36,
+          "focusCapacity": 0.86,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Rain",
+          "transportModeExpected": "Walk"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000002",
+          "episodeType": "MorningWorkBlock",
+          "humanAction": {
+            "actionType": "DoMorningWork",
+            "title": "Start focused work block or preparation",
+            "startedAtLocal": "2024-10-19T08:37:00"
+          },
+          "semanticFacts": [
+            "Laptop becomes active",
+            "The user is working or preparing materials",
+            "Desktop activity and files can observe the session"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000003",
+            "source": "phone.notes",
+            "eventType": "note_edited",
+            "occurredAtLocal": "2024-10-19T06:57:00",
+            "payload": {
+              "noteTitle": "Today",
+              "charsAdded": 0,
+              "containsMoneyAmounts": false,
+              "containsTomorrowPlan": false,
+              "action": "view_only"
+            }
+          },
+          {
+            "eventId": "evt_000004",
+            "source": "phone.messenger",
+            "eventType": "message_received",
+            "occurredAtLocal": "2024-10-19T06:59:00",
+            "payload": {
+              "channel": "Telegram",
+              "senderRole": "Family",
+              "messageCategory": "Personal",
+              "containsMeetingInfo": false,
+              "containsLocation": false,
+              "summary": "Доброе утро"
+            }
+          },
+          {
+            "eventId": "evt_000005",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T07:01:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000006",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T07:15:00",
+            "payload": {
+              "avgHeartRate": 67,
+              "maxHeartRate": 91,
+              "windowMinutes": 10
+            }
+          },
+          {
+            "eventId": "evt_000007",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:35:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000008",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:37:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Word"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000009",
+          "userId": "persona_000804",
+          "deviceId": "laptop_work",
+          "source": "desktop.files",
+          "eventType": "document_edit_session",
+          "occurredAtUtc": "2024-10-19T05:45:00Z",
+          "occurredAtLocal": "2024-10-19T08:45:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "app": "Word",
+            "documentName": "Q3_report_v4.pptx",
+            "sessionDurationMinutes": 55,
+            "keyboardActivityLevel": 0.54,
+            "windowFocusRatio": 0.95
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_009",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T09:01:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Morning",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.82,
+          "stress": 0.5,
+          "focusCapacity": 0.87,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "LightSnow",
+          "transportModeExpected": "Walk"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000002",
+          "episodeType": "MorningWorkBlock",
+          "humanAction": {
+            "actionType": "DoMorningWork",
+            "title": "Start focused work block or preparation",
+            "startedAtLocal": "2024-10-19T08:45:00"
+          },
+          "semanticFacts": [
+            "Laptop becomes active",
+            "The user is working or preparing materials",
+            "Desktop activity and files can observe the session"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000004",
+            "source": "phone.messenger",
+            "eventType": "message_received",
+            "occurredAtLocal": "2024-10-19T06:59:00",
+            "payload": {
+              "channel": "Telegram",
+              "senderRole": "Family",
+              "messageCategory": "Personal",
+              "containsMeetingInfo": false,
+              "containsLocation": false,
+              "summary": "Доброе утро"
+            }
+          },
+          {
+            "eventId": "evt_000005",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T07:01:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000006",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T07:15:00",
+            "payload": {
+              "avgHeartRate": 67,
+              "maxHeartRate": 91,
+              "windowMinutes": 10
+            }
+          },
+          {
+            "eventId": "evt_000007",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:35:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000008",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:37:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000009",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T08:45:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "sessionDurationMinutes": 55,
+              "keyboardActivityLevel": 0.54,
+              "windowFocusRatio": 0.95
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000010",
+          "userId": "persona_000804",
+          "deviceId": "laptop_work",
+          "source": "desktop.activity",
+          "eventType": "app_focus_changed",
+          "occurredAtUtc": "2024-10-19T06:01:00Z",
+          "occurredAtLocal": "2024-10-19T09:01:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "fromApp": "Word",
+            "toApp": "Teams"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_010",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T09:22:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Morning",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.84,
+          "stress": 0.5,
+          "focusCapacity": 0.89,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Cloudy",
+          "transportModeExpected": "Walk"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000002",
+          "episodeType": "MorningWorkBlock",
+          "humanAction": {
+            "actionType": "DoMorningWork",
+            "title": "Start focused work block or preparation",
+            "startedAtLocal": "2024-10-19T09:01:00"
+          },
+          "semanticFacts": [
+            "Laptop becomes active",
+            "The user is working or preparing materials",
+            "Desktop activity and files can observe the session"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000005",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T07:01:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000006",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T07:15:00",
+            "payload": {
+              "avgHeartRate": 67,
+              "maxHeartRate": 91,
+              "windowMinutes": 10
+            }
+          },
+          {
+            "eventId": "evt_000007",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:35:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000008",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:37:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000009",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T08:45:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "sessionDurationMinutes": 55,
+              "keyboardActivityLevel": 0.54,
+              "windowFocusRatio": 0.95
+            }
+          },
+          {
+            "eventId": "evt_000010",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T09:01:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Teams"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000011",
+          "userId": "persona_000804",
+          "deviceId": "laptop_work",
+          "source": "desktop.files",
+          "eventType": "file_exported",
+          "occurredAtUtc": "2024-10-19T06:22:00Z",
+          "occurredAtLocal": "2024-10-19T09:22:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "app": "Word",
+            "documentName": "Q3_report_v4.pptx",
+            "exportFormat": "pdf"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_011",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T12:29:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Midday",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.77,
+          "stress": 0.5,
+          "focusCapacity": 0.82,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Cloudy",
+          "transportModeExpected": "Metro"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000003",
+          "episodeType": "MeetingOrDeepWork",
+          "humanAction": {
+            "actionType": "AttendWorkSession",
+            "title": "Attend meeting or continue an important work block",
+            "startedAtLocal": "2024-10-19T09:22:00"
+          },
+          "semanticFacts": [
+            "Desktop and calendar can observe the work period",
+            "Phone may stay mostly quiet"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000006",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T07:15:00",
+            "payload": {
+              "avgHeartRate": 67,
+              "maxHeartRate": 91,
+              "windowMinutes": 10
+            }
+          },
+          {
+            "eventId": "evt_000007",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:35:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000008",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:37:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000009",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T08:45:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "sessionDurationMinutes": 55,
+              "keyboardActivityLevel": 0.54,
+              "windowFocusRatio": 0.95
+            }
+          },
+          {
+            "eventId": "evt_000010",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T09:01:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Teams"
+            }
+          },
+          {
+            "eventId": "evt_000011",
+            "source": "desktop.files",
+            "eventType": "file_exported",
+            "occurredAtLocal": "2024-10-19T09:22:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "exportFormat": "pdf"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000012",
+          "userId": "persona_000804",
+          "deviceId": "laptop_work",
+          "source": "desktop.activity",
+          "eventType": "app_focus_changed",
+          "occurredAtUtc": "2024-10-19T09:29:00Z",
+          "occurredAtLocal": "2024-10-19T12:29:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "fromApp": "Browser",
+            "toApp": "Browser"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_012",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T12:31:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Midday",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.76,
+          "stress": 0.5,
+          "focusCapacity": 0.81,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Cloudy",
+          "transportModeExpected": "Metro"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000003",
+          "episodeType": "MeetingOrDeepWork",
+          "humanAction": {
+            "actionType": "AttendWorkSession",
+            "title": "Attend meeting or continue an important work block",
+            "startedAtLocal": "2024-10-19T12:29:00"
+          },
+          "semanticFacts": [
+            "Desktop and calendar can observe the work period",
+            "Phone may stay mostly quiet"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000007",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:35:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000008",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:37:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000009",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T08:45:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "sessionDurationMinutes": 55,
+              "keyboardActivityLevel": 0.54,
+              "windowFocusRatio": 0.95
+            }
+          },
+          {
+            "eventId": "evt_000010",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T09:01:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Teams"
+            }
+          },
+          {
+            "eventId": "evt_000011",
+            "source": "desktop.files",
+            "eventType": "file_exported",
+            "occurredAtLocal": "2024-10-19T09:22:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "exportFormat": "pdf"
+            }
+          },
+          {
+            "eventId": "evt_000012",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T12:29:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Browser"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000013",
+          "userId": "persona_000804",
+          "deviceId": "laptop_work",
+          "source": "desktop.files",
+          "eventType": "document_edit_session",
+          "occurredAtUtc": "2024-10-19T09:31:00Z",
+          "occurredAtLocal": "2024-10-19T12:31:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "app": "Browser",
+            "documentName": "finance_model.xlsx",
+            "sessionDurationMinutes": 61,
+            "keyboardActivityLevel": 0.7,
+            "windowFocusRatio": 0.7
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_013",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T14:13:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "coffee_shop",
+          "energy": 0.7,
+          "stress": 0.5,
+          "focusCapacity": 0.65,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "LightSnow",
+          "transportModeExpected": "Metro"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000004",
+          "episodeType": "LunchOrCoffeeRun",
+          "humanAction": {
+            "actionType": "PurchaseMeal",
+            "title": "Buy lunch, coffee, or groceries",
+            "startedAtLocal": "2024-10-19T12:31:00"
+          },
+          "semanticFacts": [
+            "Bank push or wallet event should observe a purchase",
+            "GPS stays consistent with current area"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000008",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T08:37:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Word"
+            }
+          },
+          {
+            "eventId": "evt_000009",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T08:45:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "sessionDurationMinutes": 55,
+              "keyboardActivityLevel": 0.54,
+              "windowFocusRatio": 0.95
+            }
+          },
+          {
+            "eventId": "evt_000010",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T09:01:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Teams"
+            }
+          },
+          {
+            "eventId": "evt_000011",
+            "source": "desktop.files",
+            "eventType": "file_exported",
+            "occurredAtLocal": "2024-10-19T09:22:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "exportFormat": "pdf"
+            }
+          },
+          {
+            "eventId": "evt_000012",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T12:29:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Browser"
+            }
+          },
+          {
+            "eventId": "evt_000013",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T12:31:00",
+            "payload": {
+              "app": "Browser",
+              "documentName": "finance_model.xlsx",
+              "sessionDurationMinutes": 61,
+              "keyboardActivityLevel": 0.7,
+              "windowFocusRatio": 0.7
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000014",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.screen",
+          "eventType": "screen_unlock",
+          "occurredAtUtc": "2024-10-19T11:13:00Z",
+          "occurredAtLocal": "2024-10-19T14:13:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "coffee_shop"
+          },
+          "payload": {}
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_014",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T14:14:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "coffee_shop",
+          "energy": 0.7,
+          "stress": 0.55,
+          "focusCapacity": 0.65,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.28,
+          "weather": "Clear",
+          "transportModeExpected": "Taxi"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000004",
+          "episodeType": "LunchOrCoffeeRun",
+          "humanAction": {
+            "actionType": "PurchaseMeal",
+            "title": "Buy lunch, coffee, or groceries",
+            "startedAtLocal": "2024-10-19T14:13:00"
+          },
+          "semanticFacts": [
+            "Bank push or wallet event should observe a purchase",
+            "GPS stays consistent with current area"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000009",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T08:45:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "sessionDurationMinutes": 55,
+              "keyboardActivityLevel": 0.54,
+              "windowFocusRatio": 0.95
+            }
+          },
+          {
+            "eventId": "evt_000010",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T09:01:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Teams"
+            }
+          },
+          {
+            "eventId": "evt_000011",
+            "source": "desktop.files",
+            "eventType": "file_exported",
+            "occurredAtLocal": "2024-10-19T09:22:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "exportFormat": "pdf"
+            }
+          },
+          {
+            "eventId": "evt_000012",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T12:29:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Browser"
+            }
+          },
+          {
+            "eventId": "evt_000013",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T12:31:00",
+            "payload": {
+              "app": "Browser",
+              "documentName": "finance_model.xlsx",
+              "sessionDurationMinutes": 61,
+              "keyboardActivityLevel": 0.7,
+              "windowFocusRatio": 0.7
+            }
+          },
+          {
+            "eventId": "evt_000014",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T14:13:00",
+            "payload": {}
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000015",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.wallet",
+          "eventType": "merchant_payment",
+          "occurredAtUtc": "2024-10-19T11:14:00Z",
+          "occurredAtLocal": "2024-10-19T14:14:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "coffee_shop"
+          },
+          "payload": {
+            "merchant": "Surf Coffee",
+            "amount": 433,
+            "currency": "RUB",
+            "category": "food_and_drink",
+            "paymentMethod": "Card"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_015",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T14:15:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "coffee_shop",
+          "energy": 0.7,
+          "stress": 0.55,
+          "focusCapacity": 0.65,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.28,
+          "weather": "Windy",
+          "transportModeExpected": "Metro"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000004",
+          "episodeType": "LunchOrCoffeeRun",
+          "humanAction": {
+            "actionType": "PurchaseMeal",
+            "title": "Buy lunch, coffee, or groceries",
+            "startedAtLocal": "2024-10-19T14:14:00"
+          },
+          "semanticFacts": [
+            "Bank push or wallet event should observe a purchase",
+            "GPS stays consistent with current area"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000010",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T09:01:00",
+            "payload": {
+              "fromApp": "Word",
+              "toApp": "Teams"
+            }
+          },
+          {
+            "eventId": "evt_000011",
+            "source": "desktop.files",
+            "eventType": "file_exported",
+            "occurredAtLocal": "2024-10-19T09:22:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "exportFormat": "pdf"
+            }
+          },
+          {
+            "eventId": "evt_000012",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T12:29:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Browser"
+            }
+          },
+          {
+            "eventId": "evt_000013",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T12:31:00",
+            "payload": {
+              "app": "Browser",
+              "documentName": "finance_model.xlsx",
+              "sessionDurationMinutes": 61,
+              "keyboardActivityLevel": 0.7,
+              "windowFocusRatio": 0.7
+            }
+          },
+          {
+            "eventId": "evt_000014",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T14:13:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000015",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:14:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000016",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "bank.push",
+          "eventType": "merchant_payment",
+          "occurredAtUtc": "2024-10-19T11:15:00Z",
+          "occurredAtLocal": "2024-10-19T14:15:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "coffee_shop"
+          },
+          "payload": {
+            "merchant": "Surf Coffee",
+            "amount": 433,
+            "currency": "RUB",
+            "category": "food_and_drink",
+            "paymentMethod": "Card"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_016",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T14:17:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "coffee_shop",
+          "energy": 0.7,
+          "stress": 0.5,
+          "focusCapacity": 0.65,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Clear",
+          "transportModeExpected": "Metro"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000004",
+          "episodeType": "LunchOrCoffeeRun",
+          "humanAction": {
+            "actionType": "PurchaseMeal",
+            "title": "Buy lunch, coffee, or groceries",
+            "startedAtLocal": "2024-10-19T14:15:00"
+          },
+          "semanticFacts": [
+            "Bank push or wallet event should observe a purchase",
+            "GPS stays consistent with current area"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000011",
+            "source": "desktop.files",
+            "eventType": "file_exported",
+            "occurredAtLocal": "2024-10-19T09:22:00",
+            "payload": {
+              "app": "Word",
+              "documentName": "Q3_report_v4.pptx",
+              "exportFormat": "pdf"
+            }
+          },
+          {
+            "eventId": "evt_000012",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T12:29:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Browser"
+            }
+          },
+          {
+            "eventId": "evt_000013",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T12:31:00",
+            "payload": {
+              "app": "Browser",
+              "documentName": "finance_model.xlsx",
+              "sessionDurationMinutes": 61,
+              "keyboardActivityLevel": 0.7,
+              "windowFocusRatio": 0.7
+            }
+          },
+          {
+            "eventId": "evt_000014",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T14:13:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000015",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:14:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000016",
+            "source": "bank.push",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:15:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000017",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.screen",
+          "eventType": "screen_lock",
+          "occurredAtUtc": "2024-10-19T11:17:00Z",
+          "occurredAtLocal": "2024-10-19T14:17:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "coffee_shop"
+          },
+          "payload": {}
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_017",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T15:03:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.67,
+          "stress": 0.5,
+          "focusCapacity": 0.62,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Rain",
+          "transportModeExpected": "Taxi"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000005",
+          "episodeType": "FollowupCoordination",
+          "humanAction": {
+            "actionType": "CoordinatePlans",
+            "title": "Call or message someone to coordinate the day",
+            "startedAtLocal": "2024-10-19T14:17:00"
+          },
+          "semanticFacts": [
+            "Phone call or message becomes visible",
+            "Can be personal or work-related"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000012",
+            "source": "desktop.activity",
+            "eventType": "app_focus_changed",
+            "occurredAtLocal": "2024-10-19T12:29:00",
+            "payload": {
+              "fromApp": "Browser",
+              "toApp": "Browser"
+            }
+          },
+          {
+            "eventId": "evt_000013",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T12:31:00",
+            "payload": {
+              "app": "Browser",
+              "documentName": "finance_model.xlsx",
+              "sessionDurationMinutes": 61,
+              "keyboardActivityLevel": 0.7,
+              "windowFocusRatio": 0.7
+            }
+          },
+          {
+            "eventId": "evt_000014",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T14:13:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000015",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:14:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000016",
+            "source": "bank.push",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:15:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000017",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T14:17:00",
+            "payload": {}
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000018",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.screen",
+          "eventType": "screen_unlock",
+          "occurredAtUtc": "2024-10-19T12:03:00Z",
+          "occurredAtLocal": "2024-10-19T15:03:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {}
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_018",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T15:04:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.67,
+          "stress": 0.55,
+          "focusCapacity": 0.62,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Cloudy",
+          "transportModeExpected": "Metro"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000005",
+          "episodeType": "FollowupCoordination",
+          "humanAction": {
+            "actionType": "CoordinatePlans",
+            "title": "Call or message someone to coordinate the day",
+            "startedAtLocal": "2024-10-19T15:03:00"
+          },
+          "semanticFacts": [
+            "Phone call or message becomes visible",
+            "Can be personal or work-related"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000013",
+            "source": "desktop.files",
+            "eventType": "document_edit_session",
+            "occurredAtLocal": "2024-10-19T12:31:00",
+            "payload": {
+              "app": "Browser",
+              "documentName": "finance_model.xlsx",
+              "sessionDurationMinutes": 61,
+              "keyboardActivityLevel": 0.7,
+              "windowFocusRatio": 0.7
+            }
+          },
+          {
+            "eventId": "evt_000014",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T14:13:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000015",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:14:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000016",
+            "source": "bank.push",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:15:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000017",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T14:17:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000018",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T15:03:00",
+            "payload": {}
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000019",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.calls",
+          "eventType": "call_started",
+          "occurredAtUtc": "2024-10-19T12:04:00Z",
+          "occurredAtLocal": "2024-10-19T15:04:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "contactRole": "ServiceCenter",
+            "channel": "Phone"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_019",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T15:06:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.67,
+          "stress": 0.5,
+          "focusCapacity": 0.62,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Clear",
+          "transportModeExpected": "Metro"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000005",
+          "episodeType": "FollowupCoordination",
+          "humanAction": {
+            "actionType": "CoordinatePlans",
+            "title": "Call or message someone to coordinate the day",
+            "startedAtLocal": "2024-10-19T15:04:00"
+          },
+          "semanticFacts": [
+            "Phone call or message becomes visible",
+            "Can be personal or work-related"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000014",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T14:13:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000015",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:14:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000016",
+            "source": "bank.push",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:15:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000017",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T14:17:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000018",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T15:03:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000019",
+            "source": "phone.calls",
+            "eventType": "call_started",
+            "occurredAtLocal": "2024-10-19T15:04:00",
+            "payload": {
+              "contactRole": "ServiceCenter",
+              "channel": "Phone"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000021",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.screen",
+          "eventType": "screen_lock",
+          "occurredAtUtc": "2024-10-19T12:06:00Z",
+          "occurredAtLocal": "2024-10-19T15:06:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {}
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_020",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T15:11:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.66,
+          "stress": 0.5,
+          "focusCapacity": 0.61,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Rain",
+          "transportModeExpected": "Walk"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000005",
+          "episodeType": "FollowupCoordination",
+          "humanAction": {
+            "actionType": "CoordinatePlans",
+            "title": "Call or message someone to coordinate the day",
+            "startedAtLocal": "2024-10-19T15:06:00"
+          },
+          "semanticFacts": [
+            "Phone call or message becomes visible",
+            "Can be personal or work-related"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000015",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:14:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000016",
+            "source": "bank.push",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:15:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000017",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T14:17:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000018",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T15:03:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000019",
+            "source": "phone.calls",
+            "eventType": "call_started",
+            "occurredAtLocal": "2024-10-19T15:04:00",
+            "payload": {
+              "contactRole": "ServiceCenter",
+              "channel": "Phone"
+            }
+          },
+          {
+            "eventId": "evt_000021",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T15:06:00",
+            "payload": {}
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000020",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.calls",
+          "eventType": "call_ended",
+          "occurredAtUtc": "2024-10-19T12:11:00Z",
+          "occurredAtLocal": "2024-10-19T15:11:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "durationMinutes": 7,
+            "outcome": "RequestedInfo"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_021",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T16:16:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_desk",
+          "energy": 0.62,
+          "stress": 0.5,
+          "focusCapacity": 0.57,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Cloudy",
+          "transportModeExpected": "Metro"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000006",
+          "episodeType": "AfternoonTransfer",
+          "humanAction": {
+            "actionType": "Travel",
+            "title": "Move between locations for errands or return",
+            "startedAtLocal": "2024-10-19T15:11:00"
+          },
+          "semanticFacts": [
+            "GPS or taxi events should show movement",
+            "Can precede practical errands"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000016",
+            "source": "bank.push",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T14:15:00",
+            "payload": {
+              "merchant": "Surf Coffee",
+              "amount": 433,
+              "currency": "RUB",
+              "category": "food_and_drink",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000017",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T14:17:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000018",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T15:03:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000019",
+            "source": "phone.calls",
+            "eventType": "call_started",
+            "occurredAtLocal": "2024-10-19T15:04:00",
+            "payload": {
+              "contactRole": "ServiceCenter",
+              "channel": "Phone"
+            }
+          },
+          {
+            "eventId": "evt_000021",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T15:06:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000020",
+            "source": "phone.calls",
+            "eventType": "call_ended",
+            "occurredAtLocal": "2024-10-19T15:11:00",
+            "payload": {
+              "durationMinutes": 7,
+              "outcome": "RequestedInfo"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000022",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.gps",
+          "eventType": "gps_departure",
+          "occurredAtUtc": "2024-10-19T13:16:00Z",
+          "occurredAtLocal": "2024-10-19T16:16:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_desk"
+          },
+          "payload": {
+            "destinationLabel": "restaurant"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_022",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T16:34:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Afternoon",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "restaurant",
+          "energy": 0.61,
+          "stress": 0.5,
+          "focusCapacity": 0.56,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Windy",
+          "transportModeExpected": "Taxi"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000006",
+          "episodeType": "AfternoonTransfer",
+          "humanAction": {
+            "actionType": "Travel",
+            "title": "Move between locations for errands or return",
+            "startedAtLocal": "2024-10-19T16:16:00"
+          },
+          "semanticFacts": [
+            "GPS or taxi events should show movement",
+            "Can precede practical errands"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000017",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T14:17:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000018",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T15:03:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000019",
+            "source": "phone.calls",
+            "eventType": "call_started",
+            "occurredAtLocal": "2024-10-19T15:04:00",
+            "payload": {
+              "contactRole": "ServiceCenter",
+              "channel": "Phone"
+            }
+          },
+          {
+            "eventId": "evt_000021",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T15:06:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000020",
+            "source": "phone.calls",
+            "eventType": "call_ended",
+            "occurredAtLocal": "2024-10-19T15:11:00",
+            "payload": {
+              "durationMinutes": 7,
+              "outcome": "RequestedInfo"
+            }
+          },
+          {
+            "eventId": "evt_000022",
+            "source": "phone.gps",
+            "eventType": "gps_departure",
+            "occurredAtLocal": "2024-10-19T16:16:00",
+            "payload": {
+              "destinationLabel": "restaurant"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000023",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.gps",
+          "eventType": "gps_arrival",
+          "occurredAtUtc": "2024-10-19T13:34:00Z",
+          "occurredAtLocal": "2024-10-19T16:34:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "restaurant"
+          },
+          "payload": {
+            "placeLabel": "restaurant",
+            "transportMode": "Metro"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_023",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T19:24:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Evening",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_apartment",
+          "energy": 0.42,
+          "stress": 0.38,
+          "focusCapacity": 0.37,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Rain",
+          "transportModeExpected": "Walk"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000007",
+          "episodeType": "EveningHomeRoutine",
+          "humanAction": {
+            "actionType": "WindDown",
+            "title": "Return home and settle evening routine",
+            "startedAtLocal": "2024-10-19T16:34:00"
+          },
+          "semanticFacts": [
+            "Likely lower-intensity device events at home"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000018",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T15:03:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000019",
+            "source": "phone.calls",
+            "eventType": "call_started",
+            "occurredAtLocal": "2024-10-19T15:04:00",
+            "payload": {
+              "contactRole": "ServiceCenter",
+              "channel": "Phone"
+            }
+          },
+          {
+            "eventId": "evt_000021",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T15:06:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000020",
+            "source": "phone.calls",
+            "eventType": "call_ended",
+            "occurredAtLocal": "2024-10-19T15:11:00",
+            "payload": {
+              "durationMinutes": 7,
+              "outcome": "RequestedInfo"
+            }
+          },
+          {
+            "eventId": "evt_000022",
+            "source": "phone.gps",
+            "eventType": "gps_departure",
+            "occurredAtLocal": "2024-10-19T16:16:00",
+            "payload": {
+              "destinationLabel": "restaurant"
+            }
+          },
+          {
+            "eventId": "evt_000023",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T16:34:00",
+            "payload": {
+              "placeLabel": "restaurant",
+              "transportMode": "Metro"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000024",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.gps",
+          "eventType": "gps_arrival",
+          "occurredAtUtc": "2024-10-19T16:24:00Z",
+          "occurredAtLocal": "2024-10-19T19:24:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_apartment"
+          },
+          "payload": {
+            "placeLabel": "home_apartment",
+            "transportMode": "Taxi"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_024",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T19:40:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Evening",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_apartment",
+          "energy": 0.41,
+          "stress": 0.43,
+          "focusCapacity": 0.36,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.28,
+          "weather": "Clear",
+          "transportModeExpected": "Walk"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000007",
+          "episodeType": "EveningHomeRoutine",
+          "humanAction": {
+            "actionType": "WindDown",
+            "title": "Return home and settle evening routine",
+            "startedAtLocal": "2024-10-19T19:24:00"
+          },
+          "semanticFacts": [
+            "Likely lower-intensity device events at home"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000019",
+            "source": "phone.calls",
+            "eventType": "call_started",
+            "occurredAtLocal": "2024-10-19T15:04:00",
+            "payload": {
+              "contactRole": "ServiceCenter",
+              "channel": "Phone"
+            }
+          },
+          {
+            "eventId": "evt_000021",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T15:06:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000020",
+            "source": "phone.calls",
+            "eventType": "call_ended",
+            "occurredAtLocal": "2024-10-19T15:11:00",
+            "payload": {
+              "durationMinutes": 7,
+              "outcome": "RequestedInfo"
+            }
+          },
+          {
+            "eventId": "evt_000022",
+            "source": "phone.gps",
+            "eventType": "gps_departure",
+            "occurredAtLocal": "2024-10-19T16:16:00",
+            "payload": {
+              "destinationLabel": "restaurant"
+            }
+          },
+          {
+            "eventId": "evt_000023",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T16:34:00",
+            "payload": {
+              "placeLabel": "restaurant",
+              "transportMode": "Metro"
+            }
+          },
+          {
+            "eventId": "evt_000024",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T19:24:00",
+            "payload": {
+              "placeLabel": "home_apartment",
+              "transportMode": "Taxi"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000025",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.wallet",
+          "eventType": "merchant_payment",
+          "occurredAtUtc": "2024-10-19T16:40:00Z",
+          "occurredAtLocal": "2024-10-19T19:40:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_apartment"
+          },
+          "payload": {
+            "merchant": "Самокат",
+            "amount": 528,
+            "currency": "RUB",
+            "category": "delivery",
+            "paymentMethod": "Card"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_025",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T19:52:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Evening",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_apartment",
+          "energy": 0.46,
+          "stress": 0.34,
+          "focusCapacity": 0.41,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Rain",
+          "transportModeExpected": "Metro"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000007",
+          "episodeType": "EveningHomeRoutine",
+          "humanAction": {
+            "actionType": "WindDown",
+            "title": "Return home and settle evening routine",
+            "startedAtLocal": "2024-10-19T19:40:00"
+          },
+          "semanticFacts": [
+            "Likely lower-intensity device events at home"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000021",
+            "source": "phone.screen",
+            "eventType": "screen_lock",
+            "occurredAtLocal": "2024-10-19T15:06:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000020",
+            "source": "phone.calls",
+            "eventType": "call_ended",
+            "occurredAtLocal": "2024-10-19T15:11:00",
+            "payload": {
+              "durationMinutes": 7,
+              "outcome": "RequestedInfo"
+            }
+          },
+          {
+            "eventId": "evt_000022",
+            "source": "phone.gps",
+            "eventType": "gps_departure",
+            "occurredAtLocal": "2024-10-19T16:16:00",
+            "payload": {
+              "destinationLabel": "restaurant"
+            }
+          },
+          {
+            "eventId": "evt_000023",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T16:34:00",
+            "payload": {
+              "placeLabel": "restaurant",
+              "transportMode": "Metro"
+            }
+          },
+          {
+            "eventId": "evt_000024",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T19:24:00",
+            "payload": {
+              "placeLabel": "home_apartment",
+              "transportMode": "Taxi"
+            }
+          },
+          {
+            "eventId": "evt_000025",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T19:40:00",
+            "payload": {
+              "merchant": "Самокат",
+              "amount": 528,
+              "currency": "RUB",
+              "category": "delivery",
+              "paymentMethod": "Card"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000026",
+          "userId": "persona_000804",
+          "deviceId": "watch_main",
+          "source": "wearable.heart_rate",
+          "eventType": "heart_rate_window",
+          "occurredAtUtc": "2024-10-19T16:52:00Z",
+          "occurredAtLocal": "2024-10-19T19:52:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_apartment"
+          },
+          "payload": {
+            "avgHeartRate": 73,
+            "maxHeartRate": 84,
+            "windowMinutes": 10
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_026",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T21:01:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Evening",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_apartment",
+          "energy": 0.36,
+          "stress": 0.38,
+          "focusCapacity": 0.31,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Rain",
+          "transportModeExpected": "Walk"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000008",
+          "episodeType": "DailyReviewAndPlan",
+          "humanAction": {
+            "actionType": "UpdateNotes",
+            "title": "Write what happened today and note tomorrow plan",
+            "startedAtLocal": "2024-10-19T19:52:00"
+          },
+          "semanticFacts": [
+            "Phone notes should be opened and edited",
+            "May contain money amounts and tomorrow plan"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000020",
+            "source": "phone.calls",
+            "eventType": "call_ended",
+            "occurredAtLocal": "2024-10-19T15:11:00",
+            "payload": {
+              "durationMinutes": 7,
+              "outcome": "RequestedInfo"
+            }
+          },
+          {
+            "eventId": "evt_000022",
+            "source": "phone.gps",
+            "eventType": "gps_departure",
+            "occurredAtLocal": "2024-10-19T16:16:00",
+            "payload": {
+              "destinationLabel": "restaurant"
+            }
+          },
+          {
+            "eventId": "evt_000023",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T16:34:00",
+            "payload": {
+              "placeLabel": "restaurant",
+              "transportMode": "Metro"
+            }
+          },
+          {
+            "eventId": "evt_000024",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T19:24:00",
+            "payload": {
+              "placeLabel": "home_apartment",
+              "transportMode": "Taxi"
+            }
+          },
+          {
+            "eventId": "evt_000025",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T19:40:00",
+            "payload": {
+              "merchant": "Самокат",
+              "amount": 528,
+              "currency": "RUB",
+              "category": "delivery",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000026",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T19:52:00",
+            "payload": {
+              "avgHeartRate": 73,
+              "maxHeartRate": 84,
+              "windowMinutes": 10
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000027",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.screen",
+          "eventType": "screen_unlock",
+          "occurredAtUtc": "2024-10-19T18:01:00Z",
+          "occurredAtLocal": "2024-10-19T21:01:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_apartment"
+          },
+          "payload": {}
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_027",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T21:02:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Evening",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_apartment",
+          "energy": 0.36,
+          "stress": 0.38,
+          "focusCapacity": 0.31,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Cloudy",
+          "transportModeExpected": "Taxi"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000008",
+          "episodeType": "DailyReviewAndPlan",
+          "humanAction": {
+            "actionType": "UpdateNotes",
+            "title": "Write what happened today and note tomorrow plan",
+            "startedAtLocal": "2024-10-19T21:01:00"
+          },
+          "semanticFacts": [
+            "Phone notes should be opened and edited",
+            "May contain money amounts and tomorrow plan"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000022",
+            "source": "phone.gps",
+            "eventType": "gps_departure",
+            "occurredAtLocal": "2024-10-19T16:16:00",
+            "payload": {
+              "destinationLabel": "restaurant"
+            }
+          },
+          {
+            "eventId": "evt_000023",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T16:34:00",
+            "payload": {
+              "placeLabel": "restaurant",
+              "transportMode": "Metro"
+            }
+          },
+          {
+            "eventId": "evt_000024",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T19:24:00",
+            "payload": {
+              "placeLabel": "home_apartment",
+              "transportMode": "Taxi"
+            }
+          },
+          {
+            "eventId": "evt_000025",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T19:40:00",
+            "payload": {
+              "merchant": "Самокат",
+              "amount": 528,
+              "currency": "RUB",
+              "category": "delivery",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000026",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T19:52:00",
+            "payload": {
+              "avgHeartRate": 73,
+              "maxHeartRate": 84,
+              "windowMinutes": 10
+            }
+          },
+          {
+            "eventId": "evt_000027",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T21:01:00",
+            "payload": {}
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000028",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.notes",
+          "eventType": "note_opened",
+          "occurredAtUtc": "2024-10-19T18:02:00Z",
+          "occurredAtLocal": "2024-10-19T21:02:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_apartment"
+          },
+          "payload": {
+            "noteTitle": "Итоги дня",
+            "folder": "PersonalPlanning"
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_028",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T21:05:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Evening",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_apartment",
+          "energy": 0.36,
+          "stress": 0.38,
+          "focusCapacity": 0.31,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Clear",
+          "transportModeExpected": "Taxi"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000008",
+          "episodeType": "DailyReviewAndPlan",
+          "humanAction": {
+            "actionType": "UpdateNotes",
+            "title": "Write what happened today and note tomorrow plan",
+            "startedAtLocal": "2024-10-19T21:02:00"
+          },
+          "semanticFacts": [
+            "Phone notes should be opened and edited",
+            "May contain money amounts and tomorrow plan"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000023",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T16:34:00",
+            "payload": {
+              "placeLabel": "restaurant",
+              "transportMode": "Metro"
+            }
+          },
+          {
+            "eventId": "evt_000024",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T19:24:00",
+            "payload": {
+              "placeLabel": "home_apartment",
+              "transportMode": "Taxi"
+            }
+          },
+          {
+            "eventId": "evt_000025",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T19:40:00",
+            "payload": {
+              "merchant": "Самокат",
+              "amount": 528,
+              "currency": "RUB",
+              "category": "delivery",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000026",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T19:52:00",
+            "payload": {
+              "avgHeartRate": 73,
+              "maxHeartRate": 84,
+              "windowMinutes": 10
+            }
+          },
+          {
+            "eventId": "evt_000027",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T21:01:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000028",
+            "source": "phone.notes",
+            "eventType": "note_opened",
+            "occurredAtLocal": "2024-10-19T21:02:00",
+            "payload": {
+              "noteTitle": "Итоги дня",
+              "folder": "PersonalPlanning"
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000029",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.notes",
+          "eventType": "note_edited",
+          "occurredAtUtc": "2024-10-19T18:05:00Z",
+          "occurredAtLocal": "2024-10-19T21:05:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_apartment"
+          },
+          "payload": {
+            "noteTitle": "Итоги дня",
+            "charsAdded": 257,
+            "containsMoneyAmounts": true,
+            "containsTomorrowPlan": true
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_029",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T21:07:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Evening",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_apartment",
+          "energy": 0.36,
+          "stress": 0.38,
+          "focusCapacity": 0.31,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "Windy",
+          "transportModeExpected": "Taxi"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000008",
+          "episodeType": "DailyReviewAndPlan",
+          "humanAction": {
+            "actionType": "UpdateNotes",
+            "title": "Write what happened today and note tomorrow plan",
+            "startedAtLocal": "2024-10-19T21:05:00"
+          },
+          "semanticFacts": [
+            "Phone notes should be opened and edited",
+            "May contain money amounts and tomorrow plan"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000024",
+            "source": "phone.gps",
+            "eventType": "gps_arrival",
+            "occurredAtLocal": "2024-10-19T19:24:00",
+            "payload": {
+              "placeLabel": "home_apartment",
+              "transportMode": "Taxi"
+            }
+          },
+          {
+            "eventId": "evt_000025",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T19:40:00",
+            "payload": {
+              "merchant": "Самокат",
+              "amount": 528,
+              "currency": "RUB",
+              "category": "delivery",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000026",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T19:52:00",
+            "payload": {
+              "avgHeartRate": 73,
+              "maxHeartRate": 84,
+              "windowMinutes": 10
+            }
+          },
+          {
+            "eventId": "evt_000027",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T21:01:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000028",
+            "source": "phone.notes",
+            "eventType": "note_opened",
+            "occurredAtLocal": "2024-10-19T21:02:00",
+            "payload": {
+              "noteTitle": "Итоги дня",
+              "folder": "PersonalPlanning"
+            }
+          },
+          {
+            "eventId": "evt_000029",
+            "source": "phone.notes",
+            "eventType": "note_edited",
+            "occurredAtLocal": "2024-10-19T21:05:00",
+            "payload": {
+              "noteTitle": "Итоги дня",
+              "charsAdded": 257,
+              "containsMoneyAmounts": true,
+              "containsTomorrowPlan": true
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000030",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.calendar",
+          "eventType": "calendar_event_created",
+          "occurredAtUtc": "2024-10-19T18:07:00Z",
+          "occurredAtLocal": "2024-10-19T21:07:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_apartment"
+          },
+          "payload": {
+            "eventCategory": "TomorrowPlan",
+            "scheduledInMinutes": 644
+          }
+        }
+      }
+    },
+    {
+      "requestId": "telemetry_req_persona_000804_030",
+      "mode": "GenerateNextDeviceEvent",
+      "context": {
+        "user": {
+          "userId": "persona_000804",
+          "personaId": "persona_000804",
+          "fullName": "Анастасия Белова",
+          "firstName": "Анастасия",
+          "lastName": "Белова",
+          "archetype": "YoungParent",
+          "gender": "Female",
+          "birthDate": "2001-03-04",
+          "age": 23,
+          "occupation": "Teacher",
+          "industry": "Education",
+          "employer": "АО «Орбита»",
+          "city": "Москва",
+          "timezone": "Europe/Moscow"
+        },
+        "timeContext": {
+          "localDate": "2024-10-19",
+          "localDateTime": "2024-10-19T21:09:00",
+          "dayOfWeek": "Saturday",
+          "partOfDay": "Evening",
+          "isWeekend": true
+        },
+        "worldState": {
+          "locationLabel": "home_apartment",
+          "energy": 0.36,
+          "stress": 0.38,
+          "focusCapacity": 0.31,
+          "backlogPressure": 0.49,
+          "budgetPressure": 0.16,
+          "weather": "LightSnow",
+          "transportModeExpected": "Taxi"
+        },
+        "currentEpisode": {
+          "episodeId": "episode_000008",
+          "episodeType": "DailyReviewAndPlan",
+          "humanAction": {
+            "actionType": "UpdateNotes",
+            "title": "Write what happened today and note tomorrow plan",
+            "startedAtLocal": "2024-10-19T21:07:00"
+          },
+          "semanticFacts": [
+            "Phone notes should be opened and edited",
+            "May contain money amounts and tomorrow plan"
+          ]
+        },
+        "availableDevices": [
+          {
+            "deviceId": "phone_main",
+            "deviceType": "Phone",
+            "os": "Android",
+            "isActive": true
+          },
+          {
+            "deviceId": "laptop_work",
+            "deviceType": "Laptop",
+            "os": "Windows",
+            "isActive": true
+          },
+          {
+            "deviceId": "watch_main",
+            "deviceType": "Wearable",
+            "os": "WearOS",
+            "isActive": true
+          }
+        ],
+        "observableSources": [
+          "phone.screen",
+          "phone.notes",
+          "phone.gps",
+          "phone.wallet",
+          "phone.messenger",
+          "phone.calls",
+          "phone.calendar",
+          "desktop.activity",
+          "desktop.files",
+          "wearable.activity",
+          "wearable.heart_rate",
+          "taxi.app",
+          "bank.push"
+        ],
+        "recentEvents": [
+          {
+            "eventId": "evt_000025",
+            "source": "phone.wallet",
+            "eventType": "merchant_payment",
+            "occurredAtLocal": "2024-10-19T19:40:00",
+            "payload": {
+              "merchant": "Самокат",
+              "amount": 528,
+              "currency": "RUB",
+              "category": "delivery",
+              "paymentMethod": "Card"
+            }
+          },
+          {
+            "eventId": "evt_000026",
+            "source": "wearable.heart_rate",
+            "eventType": "heart_rate_window",
+            "occurredAtLocal": "2024-10-19T19:52:00",
+            "payload": {
+              "avgHeartRate": 73,
+              "maxHeartRate": 84,
+              "windowMinutes": 10
+            }
+          },
+          {
+            "eventId": "evt_000027",
+            "source": "phone.screen",
+            "eventType": "screen_unlock",
+            "occurredAtLocal": "2024-10-19T21:01:00",
+            "payload": {}
+          },
+          {
+            "eventId": "evt_000028",
+            "source": "phone.notes",
+            "eventType": "note_opened",
+            "occurredAtLocal": "2024-10-19T21:02:00",
+            "payload": {
+              "noteTitle": "Итоги дня",
+              "folder": "PersonalPlanning"
+            }
+          },
+          {
+            "eventId": "evt_000029",
+            "source": "phone.notes",
+            "eventType": "note_edited",
+            "occurredAtLocal": "2024-10-19T21:05:00",
+            "payload": {
+              "noteTitle": "Итоги дня",
+              "charsAdded": 257,
+              "containsMoneyAmounts": true,
+              "containsTomorrowPlan": true
+            }
+          },
+          {
+            "eventId": "evt_000030",
+            "source": "phone.calendar",
+            "eventType": "calendar_event_created",
+            "occurredAtLocal": "2024-10-19T21:07:00",
+            "payload": {
+              "eventCategory": "TomorrowPlan",
+              "scheduledInMinutes": 644
+            }
+          }
+        ],
+        "generationRules": {
+          "returnJsonOnly": true,
+          "generateExactlyOneEvent": true,
+          "mustRespectObservableSources": true,
+          "mustRespectDeviceCapabilities": true,
+          "mustNotInventHiddenFacts": true,
+          "language": "en-US"
+        }
+      },
+      "target": {
+        "event": {
+          "eventId": "evt_000031",
+          "userId": "persona_000804",
+          "deviceId": "phone_main",
+          "source": "phone.screen",
+          "eventType": "screen_lock",
+          "occurredAtUtc": "2024-10-19T18:09:00Z",
+          "occurredAtLocal": "2024-10-19T21:09:00",
+          "timezone": "Europe/Moscow",
+          "location": {
+            "placeLabel": "home_apartment"
+          },
+          "payload": {}
+        }
+      }
+    }
+  ]
+}

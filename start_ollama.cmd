@@ -1,0 +1,1 @@
+ollama run qwen3.5:27b-q4_K_M --think=false

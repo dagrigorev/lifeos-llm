@@ -1,0 +1,19 @@
+root ::= "{" ws
+         "\"explanationText\"" ws ":" ws string ws "," ws
+         "\"referencedFactors\"" ws ":" ws string_array ws "," ws
+         "\"confidenceHint\"" ws ":" ws number ws "," ws
+         "\"modelNotes\"" ws ":" ws nullable_string
+         ws "}"
+
+string_array ::= "[" ws (string (ws "," ws string)*)? ws "]"
+nullable_string ::= "null" | string
+string ::= "\"" chars "\""
+chars ::= "" | char chars
+char ::= unescaped | escaped
+unescaped ::= [^"\\\x00-\x1F]
+escaped ::= "\\" (["\\/bfnrt] | ("u" hex hex hex hex))
+hex ::= [0-9a-fA-F]
+number ::= "-"? int frac?
+int ::= "0" | [1-9] [0-9]*
+frac ::= "." [0-9]+
+ws ::= [ \t\n\r]*
